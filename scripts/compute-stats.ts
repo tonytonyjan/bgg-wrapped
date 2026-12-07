@@ -26,21 +26,21 @@ export interface ComputeStatsInput {
 }
 
 const MONTH_LABELS = [
-  'Jan',
-  'Feb',
-  'Mar',
-  'Apr',
-  'May',
-  'Jun',
-  'Jul',
-  'Aug',
-  'Sep',
-  'Oct',
-  'Nov',
-  'Dec',
+  '1月',
+  '2月',
+  '3月',
+  '4月',
+  '5月',
+  '6月',
+  '7月',
+  '8月',
+  '9月',
+  '10月',
+  '11月',
+  '12月',
 ];
 
-const WEEKDAY_LABELS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const WEEKDAY_LABELS = ['週日', '週一', '週二', '週三', '週四', '週五', '週六'];
 
 function round1(n: number): number {
   return Math.round(n * 10) / 10;
@@ -64,18 +64,18 @@ function buildTimeComparisons(totalHours: number): TimeComparison[] {
 
   return [
     {
-      label: 'Extended LOTR trilogies',
-      value: `${lotrTrilogies}×`,
+      label: '《魔戒》加長版三部曲',
+      value: `${lotrTrilogies} 遍`,
       emoji: '🧙',
     },
     {
-      label: 'Flights from Taipei to Tokyo',
-      value: `${tokyoFlights}×`,
+      label: '台北飛東京航程',
+      value: `${tokyoFlights} 趟`,
       emoji: '✈️',
     },
     {
-      label: 'Full 8-hour workdays',
-      value: `${workdays}`,
+      label: '完整 8 小時上班日',
+      value: `${workdays} 天`,
       emoji: '⚡',
     },
   ];
@@ -95,10 +95,10 @@ function determineArchetype(
 
   if (avgWeight >= 3.2) {
     return {
-      title: 'Heavy Euro Architect',
-      tagline: 'No rulebook is too thick, no engine too intricate.',
+      title: '重策歐陸建築師',
+      tagline: '規則書再厚都不怕，引擎越複雜越上癮。',
       description:
-        'You thrive in deep strategic sandboxes where every turn is a delicious optimization puzzle.',
+        '你熱愛深度策略沙盒，把每一回合都玩成一場極致的最佳化腦力激盪。',
       emoji: '🧠',
       accentFrom: '#f97316',
       accentTo: '#ec4899',
@@ -110,10 +110,10 @@ function determineArchetype(
 
   if (has(['cooperative', 'campaign', 'scenario', 'solo'])) {
     return {
-      title: 'Co-op Storyteller',
-      tagline: 'Together against the box — win or lose as one.',
+      title: '合作劇本說書人',
+      tagline: '大家一條心對抗遊戲，要贏一起贏、要滅一起滅。',
       description:
-        'Narrative tension, tactical teamwork, and unforgettable shared moments define your tabletop year.',
+        '緊湊的劇情張力、默契十足的團隊合作，以及桌邊共享的熱血瞬間，構成了你今年的桌遊主旋律。',
       emoji: '🗺️',
       accentFrom: '#8b5cf6',
       accentTo: '#06b6d4',
@@ -125,10 +125,10 @@ function determineArchetype(
 
   if (has(['deck', 'bag', 'pool building', 'hand management', 'drafting'])) {
     return {
-      title: 'Card-Slinging Tactician',
-      tagline: 'Every draw is a combo waiting to happen.',
+      title: '卡牌連技戰術家',
+      tagline: '每一次抽牌，都是神級 Combo 的起點。',
       description:
-        'You love tight hand management, clever drafting, and turning a humble starting hand into a symphony.',
+        '你擅長精準的手牌管理與輪抽節奏，總能把起手牌一步步打成華麗連段。',
       emoji: '🃏',
       accentFrom: '#ec4899',
       accentTo: '#eab308',
@@ -140,10 +140,10 @@ function determineArchetype(
 
   if (avgWeight > 0 && avgWeight < 2.0) {
     return {
-      title: 'Tabletop Catalyst',
-      tagline: 'Fast teaches, loud laughs, instant rematches.',
+      title: '派對氣氛製造機',
+      tagline: '秒懂規則、笑聲不斷，一場接一場停不下來。',
       description:
-        'You keep the energy electric with snappy, accessible games that bring everyone to the table.',
+        '你總能用輕快好上手的遊戲炒熱全場氣氛，讓桌邊每個人都捨不得離席。',
       emoji: '🎉',
       accentFrom: '#10b981',
       accentTo: '#3b82f6',
@@ -154,10 +154,10 @@ function determineArchetype(
   }
 
   return {
-    title: 'All-Rounder Strategist',
-    tagline: 'From snappy fillers to crunchy mid-weight classics.',
+    title: '全能桌遊策略家',
+    tagline: '從輕快小品到燒腦中策，什麼局都接得住。',
     description:
-      'You balance sharp tactical decisions with breezy table presence — ready for whatever hits the table next.',
+      '你在深度決策與輕鬆互動之間游刃有餘，無論今晚開哪一盒都能玩得盡興。',
     emoji: '🎲',
     accentFrom: '#6366f1',
     accentTo: '#ec4899',
@@ -349,11 +349,11 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
   let weightedPlays = 0;
 
   const weightBuckets: WeightBucket[] = [
-    { label: 'Light', range: '1.0–1.8', plays: 0, percentage: 0 },
-    { label: 'Med-Light', range: '1.8–2.4', plays: 0, percentage: 0 },
-    { label: 'Medium', range: '2.4–3.1', plays: 0, percentage: 0 },
-    { label: 'Med-Heavy', range: '3.1–3.8', plays: 0, percentage: 0 },
-    { label: 'Heavy', range: '3.8–5.0', plays: 0, percentage: 0 },
+    { label: '輕策', range: '1.0–1.8', plays: 0, percentage: 0 },
+    { label: '中輕', range: '1.8–2.4', plays: 0, percentage: 0 },
+    { label: '中策', range: '2.4–3.1', plays: 0, percentage: 0 },
+    { label: '中重', range: '3.1–3.8', plays: 0, percentage: 0 },
+    { label: '重策', range: '3.8–5.0', plays: 0, percentage: 0 },
   ];
 
   for (const g of gameSummaries) {

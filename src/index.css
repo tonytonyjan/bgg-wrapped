@@ -2,8 +2,8 @@
 
 @layer base {
   :root {
-    --font-display: 'Syne', system-ui, sans-serif;
-    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-display: 'Syne', 'Noto Sans TC', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
   }
 
   html,

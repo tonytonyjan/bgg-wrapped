@@ -17,12 +17,12 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
       <div>
         <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-amber-200 uppercase">
           <Crown className="h-4 w-4" />
-          <span>Your #1 Obsessions</span>
+          <span>年度最愛榜首</span>
         </div>
         <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
           {sameTopGame
-            ? 'One game ruled them all.'
-            : 'Two champions stole the spotlight.'}
+            ? '一款神作稱霸全場。'
+            : '兩款神作各領風騷。'}
         </h2>
       </div>
 
@@ -36,7 +36,7 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
             className="flex flex-col items-center rounded-2xl border border-white/25 bg-black/30 p-3 text-center backdrop-blur-md"
           >
             <span className="inline-flex items-center gap-1 rounded-full bg-fuchsia-500/40 px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase">
-              <Flame className="h-3 w-3 text-amber-300" /> Most Played
+              <Flame className="h-3 w-3 text-amber-300" /> 最常開
             </span>
             {resolveAssetUrl(topByPlays.image) && (
               <img
@@ -49,9 +49,9 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
               {topByPlays.name}
             </p>
             <p className="font-display mt-1 text-xl font-extrabold text-amber-300">
-              {topByPlays.plays} plays
+              {topByPlays.plays} 場
             </p>
-            <p className="text-[11px] text-white/70">{topByPlays.hours}h total</p>
+            <p className="text-[11px] text-white/70">共 {topByPlays.hours} 小時</p>
           </motion.div>
         )}
 
@@ -63,7 +63,7 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
             className="flex flex-col items-center rounded-2xl border border-white/25 bg-black/30 p-3 text-center backdrop-blur-md"
           >
             <span className="inline-flex items-center gap-1 rounded-full bg-cyan-500/40 px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase">
-              <Clock className="h-3 w-3 text-cyan-200" /> Most Hours
+              <Clock className="h-3 w-3 text-cyan-200" /> 玩最久
             </span>
             {resolveAssetUrl(topByHours.image) && (
               <img
@@ -76,9 +76,9 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
               {topByHours.name}
             </p>
             <p className="font-display mt-1 text-xl font-extrabold text-cyan-200">
-              {topByHours.hours}h
+              {topByHours.hours} 小時
             </p>
-            <p className="text-[11px] text-white/70">{topByHours.plays} plays</p>
+            <p className="text-[11px] text-white/70">共 {topByHours.plays} 場</p>
           </motion.div>
         )}
       </div>
@@ -87,7 +87,7 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
       <div className="mt-1">
         <div className="mb-2 flex items-center justify-between">
           <span className="text-xs font-bold tracking-wider text-white/80 uppercase">
-            Top 5 Leaderboard
+            年度 Top 5 排行榜
           </span>
           <div
             data-interactive="true"
@@ -100,7 +100,7 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
                 tab === 'plays' ? 'bg-white text-zinc-950' : 'text-white/75 hover:text-white'
               }`}
             >
-              By Plays
+              依場次
             </button>
             <button
               type="button"
@@ -109,7 +109,7 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
                 tab === 'hours' ? 'bg-white text-zinc-950' : 'text-white/75 hover:text-white'
               }`}
             >
-              By Hours
+              依時數
             </button>
           </div>
         </div>
@@ -134,7 +134,7 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
                 {game.name}
               </span>
               <span className="font-display text-xs font-extrabold text-amber-200 tabular-nums">
-                {tab === 'plays' ? `${game.plays}×` : `${game.hours}h`}
+                {tab === 'plays' ? `${game.plays} 場` : `${game.hours}h`}
               </span>
             </div>
           ))}

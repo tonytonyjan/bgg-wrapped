@@ -10,10 +10,10 @@ export function OverviewSlide({ data }: { data: WrappedData }) {
     <div className="flex flex-1 flex-col justify-between py-2">
       <div>
         <p className="text-xs font-bold tracking-widest text-white/75 uppercase">
-          Year at a Glance
+          年度總覽
         </p>
         <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
-          What a year at the table.
+          精彩滿滿的開團一年。
         </h2>
       </div>
 
@@ -26,14 +26,14 @@ export function OverviewSlide({ data }: { data: WrappedData }) {
       >
         <div className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-amber-300 uppercase">
           <Clock className="h-4 w-4" />
-          <span>Total Time Played</span>
+          <span>總遊玩時數</span>
         </div>
         <div className="font-display mt-1 text-6xl font-extrabold tracking-tight text-white">
-          <AnimatedNumber value={overview.totalHours} decimals={1} suffix="h" />
+          <AnimatedNumber value={overview.totalHours} decimals={1} suffix=" 小時" />
         </div>
         <p className="mt-1 text-xs text-white/75">
-          {overview.totalMinutes.toLocaleString()} minutes · avg{' '}
-          {overview.avgPlayMinutes} min / play
+          共 {overview.totalMinutes.toLocaleString()} 分鐘 · 平均每場{' '}
+          {overview.avgPlayMinutes} 分鐘
         </p>
       </motion.div>
 
@@ -42,17 +42,17 @@ export function OverviewSlide({ data }: { data: WrappedData }) {
         {[
           {
             icon: Gamepad2,
-            label: 'Plays',
+            label: '總遊玩場次',
             value: overview.totalPlays,
           },
           {
             icon: Layers,
-            label: 'Unique Games',
+            label: '不重複桌遊',
             value: overview.uniqueGames,
           },
           {
             icon: CalendarDays,
-            label: 'Days Played',
+            label: '開團天數',
             value: overview.totalDaysPlayed,
           },
         ].map((stat, idx) => (
@@ -77,7 +77,7 @@ export function OverviewSlide({ data }: { data: WrappedData }) {
       {/* Fun Time Comparisons */}
       <div className="mt-4">
         <p className="mb-2 text-xs font-bold tracking-wider text-white/75 uppercase">
-          That&apos;s roughly equivalent to...
+          這些時間大約等於...
         </p>
         <div className="flex flex-col gap-2">
           {overview.timeComparisons.map((item, idx) => (

@@ -128,7 +128,7 @@ export function StoryShell({ username, year, slides }: StoryShellProps) {
         type="button"
         onClick={goPrev}
         disabled={currentIndex === 0}
-        aria-label="Previous slide"
+        aria-label="上一頁"
         className="z-20 mr-5 hidden h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white backdrop-blur-md transition hover:scale-105 hover:bg-white/20 disabled:opacity-25 disabled:hover:scale-100 md:flex cursor-pointer"
       >
         <ChevronLeft className="h-6 w-6" />
@@ -157,7 +157,7 @@ export function StoryShell({ username, year, slides }: StoryShellProps) {
                   type="button"
                   data-interactive="true"
                   onClick={() => goTo(idx)}
-                  aria-label={`Go to slide ${idx + 1}`}
+                  aria-label={`前往第 ${idx + 1} 頁`}
                   className="group relative h-1.5 flex-1 overflow-hidden rounded-full bg-white/25 cursor-pointer"
                 >
                   {isPast && <div className="h-full w-full bg-white" />}
@@ -195,17 +195,17 @@ export function StoryShell({ username, year, slides }: StoryShellProps) {
                 data-interactive="true"
                 onClick={() => setAutoPlay((v) => !v)}
                 className="flex items-center gap-1.5 rounded-full bg-black/25 px-3 py-1 text-white/90 backdrop-blur-md transition hover:bg-black/40 cursor-pointer"
-                title="Toggle Auto-Play (Space)"
+                title="切換自動播放 (空白鍵)"
               >
                 {autoPlay ? (
                   <>
                     <Pause className="h-3.5 w-3.5" />
-                    <span>Auto</span>
+                    <span>自動播放</span>
                   </>
                 ) : (
                   <>
                     <Play className="h-3.5 w-3.5" />
-                    <span>Auto</span>
+                    <span>自動播放</span>
                   </>
                 )}
               </button>
@@ -236,7 +236,7 @@ export function StoryShell({ username, year, slides }: StoryShellProps) {
         {/* Subtle Bottom Tap Hint on First Slide */}
         {currentIndex > 0 && currentIndex < total - 1 && (
           <div className="pointer-events-none relative z-20 flex justify-center pb-3 text-[11px] font-medium text-white/45">
-            Tap or use ← → keys
+            點擊畫面或使用 ← → 方向鍵切換
           </div>
         )}
       </div>
@@ -246,7 +246,7 @@ export function StoryShell({ username, year, slides }: StoryShellProps) {
         type="button"
         onClick={goNext}
         disabled={currentIndex === total - 1}
-        aria-label="Next slide"
+        aria-label="下一頁"
         className="z-20 ml-5 hidden h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white backdrop-blur-md transition hover:scale-105 hover:bg-white/20 disabled:opacity-25 disabled:hover:scale-100 md:flex cursor-pointer"
       >
         <ChevronRight className="h-6 w-6" />

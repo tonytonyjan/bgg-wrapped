@@ -13,10 +13,10 @@ export function DesignersErasSlide({ data }: { data: WrappedData }) {
       <div>
         <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
           <PenTool className="h-4 w-4 text-fuchsia-200" />
-          <span>Designers & Eras</span>
+          <span>設計師與年代</span>
         </div>
         <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
-          The minds behind your table.
+          打造你桌邊時光的幕後推手。
         </h2>
       </div>
 
@@ -29,14 +29,14 @@ export function DesignersErasSlide({ data }: { data: WrappedData }) {
           className="my-3 rounded-3xl border border-white/25 bg-black/30 p-4 backdrop-blur-md"
         >
           <p className="text-[11px] font-bold tracking-wider text-fuchsia-200 uppercase">
-            #1 Most-Played Designer
+            #1 最常玩的設計師
           </p>
           <h3 className="font-display mt-1 text-3xl font-extrabold text-white">
             {topDesigner.name}
           </h3>
           <p className="mt-1 text-xs font-semibold text-white/80">
-            {topDesigner.plays} plays across {topDesigner.uniqueGames}{' '}
-            {topDesigner.uniqueGames === 1 ? 'game' : 'games'} · led by{' '}
+            共 {topDesigner.plays} 場（橫跨 {topDesigner.uniqueGames}{' '}
+            款作品）· 代表作{' '}
             <span className="text-amber-200">{topDesigner.topGame}</span>
           </p>
 
@@ -58,10 +58,10 @@ export function DesignersErasSlide({ data }: { data: WrappedData }) {
       {/* Time Travel: Oldest Classic vs Newest Release */}
       <div>
         <div className="mb-2 flex items-center justify-between text-xs font-bold tracking-wider text-white/80 uppercase">
-          <span>Board Game Time Travel</span>
+          <span>桌遊時光機</span>
           {medianReleaseYear && (
             <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-[10px]">
-              Median: {medianReleaseYear}
+              中位數年份：{medianReleaseYear}
             </span>
           )}
         </div>
@@ -75,7 +75,7 @@ export function DesignersErasSlide({ data }: { data: WrappedData }) {
               className="flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-3 text-center backdrop-blur-md"
             >
               <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/25 px-2.5 py-0.5 text-[10px] font-bold uppercase text-amber-200">
-                <History className="h-3 w-3" /> Oldest Classic
+                <History className="h-3 w-3" /> 最經典老遊戲
               </span>
               {resolveAssetUrl(oldestGame.image) && (
                 <img
@@ -101,7 +101,7 @@ export function DesignersErasSlide({ data }: { data: WrappedData }) {
               className="flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-3 text-center backdrop-blur-md"
             >
               <span className="inline-flex items-center gap-1 rounded-full bg-cyan-400/25 px-2.5 py-0.5 text-[10px] font-bold uppercase text-cyan-200">
-                <Rocket className="h-3 w-3" /> Fresh Release
+                <Rocket className="h-3 w-3" /> 最新鮮新作
               </span>
               {resolveAssetUrl(newestGame.image) && (
                 <img

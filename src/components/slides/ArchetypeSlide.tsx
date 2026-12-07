@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Sparkles, Tags, Wrench } from 'lucide-react';
 import type { WrappedData } from '../../types/wrapped.ts';
+import { translateBggTerm } from '../../utils/bggTermsZh.ts';
 
 export function ArchetypeSlide({ data }: { data: WrappedData }) {
   const { archetype } = data;
@@ -10,10 +11,10 @@ export function ArchetypeSlide({ data }: { data: WrappedData }) {
       <div>
         <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
           <Sparkles className="h-4 w-4 text-amber-300" />
-          <span>Your Gamer DNA</span>
+          <span>桌遊玩家基因</span>
         </div>
         <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
-          Your 2026 Archetype
+          你的 {data.meta.year} 玩家類型
         </h2>
       </div>
 
@@ -31,7 +32,7 @@ export function ArchetypeSlide({ data }: { data: WrappedData }) {
           {archetype.title}
         </h3>
         <p className="mt-1.5 text-sm font-bold text-amber-200">
-          “{archetype.tagline}”
+          「{archetype.tagline}」
         </p>
         <p className="mt-2 text-xs leading-relaxed text-white/80">
           {archetype.description}
@@ -43,7 +44,7 @@ export function ArchetypeSlide({ data }: { data: WrappedData }) {
         <div>
           <div className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-wider text-white/80 uppercase">
             <Wrench className="h-3.5 w-3.5" />
-            <span>Signature Mechanics</span>
+            <span>代表性遊戲機制</span>
           </div>
           <div className="flex flex-wrap gap-1.5">
             {archetype.topMechanics.map((m, idx) => (
@@ -54,7 +55,7 @@ export function ArchetypeSlide({ data }: { data: WrappedData }) {
                 transition={{ delay: 0.25 + idx * 0.06 }}
                 className="rounded-full border border-white/20 bg-white/15 px-3 py-1 text-xs font-semibold backdrop-blur-md"
               >
-                {m.name}{' '}
+                {translateBggTerm(m.name)}{' '}
                 <span className="text-amber-200">({m.plays})</span>
               </motion.span>
             ))}
@@ -65,7 +66,7 @@ export function ArchetypeSlide({ data }: { data: WrappedData }) {
         <div>
           <div className="mb-1.5 flex items-center gap-1.5 text-xs font-bold tracking-wider text-white/80 uppercase">
             <Tags className="h-3.5 w-3.5" />
-            <span>Favorite Themes</span>
+            <span>最愛主題風格</span>
           </div>
           <div className="flex flex-wrap gap-1.5">
             {archetype.topCategories.map((c, idx) => (
@@ -76,7 +77,7 @@ export function ArchetypeSlide({ data }: { data: WrappedData }) {
                 transition={{ delay: 0.4 + idx * 0.06 }}
                 className="rounded-full border border-white/15 bg-black/30 px-3 py-1 text-xs font-semibold text-white/90 backdrop-blur-md"
               >
-                {c.name}{' '}
+                {translateBggTerm(c.name)}{' '}
                 <span className="text-cyan-200">({c.plays})</span>
               </motion.span>
             ))}

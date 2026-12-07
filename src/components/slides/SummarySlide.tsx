@@ -56,7 +56,7 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
           <div className="flex items-center justify-between">
             <div>
               <p className="text-[10px] font-bold tracking-widest text-amber-300 uppercase">
-                BGG Wrapped · {data.meta.year}
+                {data.meta.year} 桌遊年度回顧
               </p>
               <h2 className="font-display text-2xl font-extrabold text-white">
                 @{data.meta.username}
@@ -71,10 +71,10 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
           {/* Key 4-Up Stats */}
           <div className="mt-4 grid grid-cols-4 gap-2">
             {[
-              { label: 'Plays', value: String(data.overview.totalPlays) },
-              { label: 'Hours', value: `${data.overview.totalHours}h` },
-              { label: 'Games', value: String(data.overview.uniqueGames) },
-              { label: 'H-Index', value: String(data.milestones.hIndex) },
+              { label: '總場次', value: String(data.overview.totalPlays) },
+              { label: '總時數', value: `${data.overview.totalHours}h` },
+              { label: '款遊戲', value: String(data.overview.uniqueGames) },
+              { label: 'H 指數', value: String(data.milestones.hIndex) },
             ].map((s) => (
               <div
                 key={s.label}
@@ -103,14 +103,14 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
                 )}
                 <div className="min-w-0 flex-1">
                   <p className="text-[10px] font-bold tracking-wider text-fuchsia-300 uppercase">
-                    #1 Most Played
+                    #1 最常開
                   </p>
                   <p className="truncate text-sm font-extrabold text-white">
                     {topByPlays.name}
                   </p>
                 </div>
                 <span className="font-display text-base font-extrabold text-amber-300">
-                  {topByPlays.plays}×
+                  {topByPlays.plays} 場
                 </span>
               </div>
             )}
@@ -126,7 +126,7 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
                 )}
                 <div className="min-w-0 flex-1">
                   <p className="text-[10px] font-bold tracking-wider text-cyan-300 uppercase">
-                    #1 Most Hours
+                    #1 玩最久
                   </p>
                   <p className="truncate text-sm font-extrabold text-white">
                     {topByHours.name}
@@ -141,9 +141,9 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
 
           {/* Footer Badges */}
           <div className="mt-4 flex items-center justify-between border-t border-white/15 pt-3 text-[11px] font-semibold text-white/80">
-            <span>Avg Weight: {data.weightSpectrum.averageWeight.toFixed(2)}</span>
-            {topLocation && <span>Top Spot: {topLocation.name}</span>}
-            <span>New: {data.milestones.newToYouCount}</span>
+            <span>平均重度：{data.weightSpectrum.averageWeight.toFixed(2)}</span>
+            {topLocation && <span>主場：{topLocation.name}</span>}
+            <span>新坑：{data.milestones.newToYouCount} 款</span>
           </div>
         </div>
       </div>
@@ -159,13 +159,13 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
           {downloaded ? (
             <>
               <Check className="h-4 w-4 text-emerald-600" />
-              <span>Saved Summary Card!</span>
+              <span>已儲存年度總結圖！</span>
             </>
           ) : (
             <>
               <Download className="h-4 w-4" />
               <span>
-                {downloading ? 'Rendering PNG...' : 'Download Summary Card (PNG)'}
+                {downloading ? '正在產生圖片...' : '下載年度總結圖 (PNG)'}
               </span>
             </>
           )}
@@ -177,12 +177,12 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
           className="flex w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-black/25 px-6 py-3 text-xs font-bold text-white backdrop-blur-md transition hover:bg-black/40 cursor-pointer"
         >
           <RotateCcw className="h-3.5 w-3.5" />
-          <span>Replay {data.meta.year} Wrapped</span>
+          <span>再看一次 {data.meta.year} 年度回顧</span>
         </button>
 
         <p className="flex items-center justify-center gap-1 text-center text-[11px] text-white/55">
           <Sparkles className="h-3 w-3" />
-          Data powered by BoardGameGeek
+          資料來源：BoardGameGeek
         </p>
       </div>
     </div>

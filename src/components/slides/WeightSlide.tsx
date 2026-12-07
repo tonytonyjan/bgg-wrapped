@@ -13,10 +13,10 @@ export function WeightSlide({ data }: { data: WrappedData }) {
       <div>
         <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
           <Scale className="h-4 w-4 text-emerald-300" />
-          <span>Complexity Spectrum</span>
+          <span>遊戲重度光譜</span>
         </div>
         <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
-          How heavy did you go?
+          今年玩得有多燒腦？
         </h2>
       </div>
 
@@ -24,7 +24,7 @@ export function WeightSlide({ data }: { data: WrappedData }) {
       <div className="my-3 rounded-2xl border border-white/20 bg-black/25 p-4 backdrop-blur-md">
         <div className="flex items-baseline justify-between">
           <span className="text-xs font-bold tracking-wider text-white/75 uppercase">
-            Play-Weighted Avg
+            加權平均重度
           </span>
           <div className="font-display text-4xl font-extrabold text-emerald-300">
             {averageWeight.toFixed(2)}
@@ -66,7 +66,7 @@ export function WeightSlide({ data }: { data: WrappedData }) {
             className="flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-3 text-center backdrop-blur-md"
           >
             <span className="inline-flex items-center gap-1 rounded-full bg-emerald-400/25 px-2.5 py-0.5 text-[10px] font-bold uppercase text-emerald-200">
-              <Feather className="h-3 w-3" /> Lightest
+              <Feather className="h-3 w-3" /> 最輕快小品
             </span>
             {resolveAssetUrl(lightestGame.image) && (
               <img
@@ -92,7 +92,7 @@ export function WeightSlide({ data }: { data: WrappedData }) {
             className="flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-3 text-center backdrop-blur-md"
           >
             <span className="inline-flex items-center gap-1 rounded-full bg-rose-500/35 px-2.5 py-0.5 text-[10px] font-bold uppercase text-rose-200">
-              <Brain className="h-3 w-3" /> Heaviest
+              <Brain className="h-3 w-3" /> 最燒腦重策
             </span>
             {resolveAssetUrl(heaviestGame.image) && (
               <img

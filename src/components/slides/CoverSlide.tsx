@@ -17,7 +17,7 @@ export function CoverSlide({ data, onStart }: CoverSlideProps) {
         className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-bold tracking-widest uppercase backdrop-blur-md"
       >
         <Sparkles className="h-3.5 w-3.5 text-amber-300" />
-        <span>BoardGameGeek Retrospective</span>
+        <span>BoardGameGeek 桌遊年度回顧</span>
       </motion.div>
 
       <div className="my-auto flex flex-col items-center">
@@ -45,7 +45,7 @@ export function CoverSlide({ data, onStart }: CoverSlideProps) {
           transition={{ delay: 0.35 }}
           className="font-display mt-1 bg-gradient-to-r from-amber-200 via-white to-fuchsia-200 bg-clip-text text-4xl font-extrabold tracking-tight text-transparent uppercase sm:text-5xl"
         >
-          BGG Wrapped
+          桌遊年度回顧
         </motion.h1>
 
         <motion.p
@@ -54,9 +54,9 @@ export function CoverSlide({ data, onStart }: CoverSlideProps) {
           transition={{ delay: 0.48 }}
           className="mt-4 max-w-xs text-sm leading-relaxed text-white/85"
         >
-          Every roll, shuffle, and marathon night logged by{' '}
-          <span className="font-bold text-white">@{data.meta.username}</span> in{' '}
-          {data.meta.year}.
+          記錄{' '}
+          <span className="font-bold text-white">@{data.meta.username}</span>{' '}
+          在 {data.meta.year} 年的每一次擲骰、洗牌與熱血開團。
         </motion.p>
       </div>
 
@@ -71,7 +71,7 @@ export function CoverSlide({ data, onStart }: CoverSlideProps) {
         whileTap={{ scale: 0.96 }}
         className="w-full max-w-[260px] rounded-full bg-white px-8 py-4 text-base font-extrabold tracking-wide text-zinc-950 shadow-xl transition hover:bg-amber-100 cursor-pointer"
       >
-        Tap to Unwrap →
+        點擊拆封 →
       </motion.button>
     </div>
   );

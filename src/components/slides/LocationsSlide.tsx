@@ -12,10 +12,10 @@ export function LocationsSlide({ data }: { data: WrappedData }) {
       <div>
         <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
           <MapPin className="h-4 w-4 text-cyan-300" />
-          <span>Your Gaming Turf</span>
+          <span>你的桌遊主場</span>
         </div>
         <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
-          Where the magic happened.
+          歡樂開團的秘密基地。
         </h2>
       </div>
 
@@ -28,28 +28,28 @@ export function LocationsSlide({ data }: { data: WrappedData }) {
           className="my-4 rounded-3xl border border-white/25 bg-black/30 p-5 text-center backdrop-blur-md"
         >
           <span className="inline-flex items-center gap-1.5 rounded-full bg-cyan-400/25 px-3 py-1 text-xs font-bold text-cyan-200 uppercase">
-            <Compass className="h-3.5 w-3.5" /> #1 Home Base
+            <Compass className="h-3.5 w-3.5" /> #1 頭號主場
           </span>
           <h3 className="font-display mt-3 text-4xl font-extrabold text-white break-words">
             {topSpot.name}
           </h3>
           <p className="mt-2 text-sm font-semibold text-white/85">
-            <span className="text-cyan-300 font-extrabold">{topSpot.plays} plays</span>{' '}
-            · {topSpot.hours}h ({topSpot.percentage}% of logged sessions)
+            <span className="text-cyan-300 font-extrabold">{topSpot.plays} 場</span>{' '}
+            · {topSpot.hours} 小時（佔已記錄場次 {topSpot.percentage}%）
           </p>
         </motion.div>
       ) : (
         <div className="my-6 rounded-3xl border border-white/20 bg-black/25 p-6 text-center">
-          <p className="text-sm text-white/80">No locations logged in {data.meta.year}.</p>
+          <p className="text-sm text-white/80">{data.meta.year} 年沒有記錄開團地點。</p>
         </div>
       )}
 
       {/* Top Venues Bar List */}
       <div className="space-y-2.5">
         <div className="flex items-center justify-between text-xs font-bold tracking-wider text-white/75 uppercase">
-          <span>Top Venues</span>
+          <span>熱門開團據點</span>
           <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] text-white">
-            {totalUniqueLocations} unique spots
+            共 {totalUniqueLocations} 個地點
           </span>
         </div>
 
@@ -66,7 +66,7 @@ export function LocationsSlide({ data }: { data: WrappedData }) {
                     {idx + 1}. {loc.name}
                   </span>
                   <span className="shrink-0 text-cyan-200 tabular-nums">
-                    {loc.plays} plays · {loc.hours}h
+                    {loc.plays} 場 · {loc.hours}h
                   </span>
                 </div>
                 <div className="h-2 w-full overflow-hidden rounded-full bg-white/15">

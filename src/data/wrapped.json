@@ -2,7 +2,7 @@
   "meta": {
     "username": "tonytonyjan",
     "year": 2026,
-    "generatedAt": "2026-12-07T14:15:21.901Z",
+    "generatedAt": "2026-12-07T15:10:24.158Z",
     "expansionsExcludedCount": 3
   },
   "overview": {
@@ -14,18 +14,18 @@
     "totalDaysPlayed": 109,
     "timeComparisons": [
       {
-        "label": "Extended LOTR trilogies",
-        "value": "18.5×",
+        "label": "《魔戒》加長版三部曲",
+        "value": "18.5 遍",
         "emoji": "🧙"
       },
       {
-        "label": "Flights from Taipei to Tokyo",
-        "value": "65.8×",
+        "label": "台北飛東京航程",
+        "value": "65.8 趟",
         "emoji": "✈️"
       },
       {
-        "label": "Full 8-hour workdays",
-        "value": "26.3",
+        "label": "完整 8 小時上班日",
+        "value": "26.3 天",
         "emoji": "⚡"
       }
     ]
@@ -189,9 +189,9 @@
     "sameTopGame": false
   },
   "archetype": {
-    "title": "Co-op Storyteller",
-    "tagline": "Together against the box — win or lose as one.",
-    "description": "Narrative tension, tactical teamwork, and unforgettable shared moments define your tabletop year.",
+    "title": "合作劇本說書人",
+    "tagline": "大家一條心對抗遊戲，要贏一起贏、要滅一起滅。",
+    "description": "緊湊的劇情張力、默契十足的團隊合作，以及桌邊共享的熱血瞬間，構成了你今年的桌遊主旋律。",
     "emoji": "🗺️",
     "accentFrom": "#8b5cf6",
     "accentTo": "#06b6d4",
@@ -255,31 +255,31 @@
     "averageWeight": 1.77,
     "distribution": [
       {
-        "label": "Light",
+        "label": "輕策",
         "range": "1.0–1.8",
         "plays": 160,
         "percentage": 58
       },
       {
-        "label": "Med-Light",
+        "label": "中輕",
         "range": "1.8–2.4",
         "plays": 86,
         "percentage": 31
       },
       {
-        "label": "Medium",
+        "label": "中策",
         "range": "2.4–3.1",
         "plays": 11,
         "percentage": 4
       },
       {
-        "label": "Med-Heavy",
+        "label": "中重",
         "range": "3.1–3.8",
         "plays": 5,
         "percentage": 2
       },
       {
-        "label": "Heavy",
+        "label": "重策",
         "range": "3.8–5.0",
         "plays": 13,
         "percentage": 5
@@ -319,13 +319,13 @@
   "calendar": {
     "busiestMonth": {
       "month": 8,
-      "label": "Aug",
+      "label": "8月",
       "plays": 50,
       "minutes": 1830
     },
     "favoriteWeekday": {
       "day": 0,
-      "label": "Sun",
+      "label": "週日",
       "plays": 87
     },
     "longestStreakDays": 6,
@@ -343,73 +343,73 @@
     "monthlyPlays": [
       {
         "month": 1,
-        "label": "Jan",
+        "label": "1月",
         "plays": 36,
         "minutes": 1140
       },
       {
         "month": 2,
-        "label": "Feb",
+        "label": "2月",
         "plays": 2,
         "minutes": 160
       },
       {
         "month": 3,
-        "label": "Mar",
+        "label": "3月",
         "plays": 12,
         "minutes": 540
       },
       {
         "month": 4,
-        "label": "Apr",
+        "label": "4月",
         "plays": 13,
         "minutes": 600
       },
       {
         "month": 5,
-        "label": "May",
+        "label": "5月",
         "plays": 31,
         "minutes": 1530
       },
       {
         "month": 6,
-        "label": "Jun",
+        "label": "6月",
         "plays": 22,
         "minutes": 1125
       },
       {
         "month": 7,
-        "label": "Jul",
+        "label": "7月",
         "plays": 35,
         "minutes": 1155
       },
       {
         "month": 8,
-        "label": "Aug",
+        "label": "8月",
         "plays": 50,
         "minutes": 1830
       },
       {
         "month": 9,
-        "label": "Sep",
+        "label": "9月",
         "plays": 18,
         "minutes": 1095
       },
       {
         "month": 10,
-        "label": "Oct",
+        "label": "10月",
         "plays": 33,
         "minutes": 1440
       },
       {
         "month": 11,
-        "label": "Nov",
+        "label": "11月",
         "plays": 17,
         "minutes": 1710
       },
       {
         "month": 12,
-        "label": "Dec",
+        "label": "12月",
         "plays": 6,
         "minutes": 300
       }
@@ -417,37 +417,37 @@
     "weekdayPlays": [
       {
         "day": 0,
-        "label": "Sun",
+        "label": "週日",
         "plays": 87
       },
       {
         "day": 1,
-        "label": "Mon",
+        "label": "週一",
         "plays": 12
       },
       {
         "day": 2,
-        "label": "Tue",
+        "label": "週二",
         "plays": 48
       },
       {
         "day": 3,
-        "label": "Wed",
+        "label": "週三",
         "plays": 26
       },
       {
         "day": 4,
-        "label": "Thu",
+        "label": "週四",
         "plays": 36
       },
       {
         "day": 5,
-        "label": "Fri",
+        "label": "週五",
         "plays": 20
       },
       {
         "day": 6,
-        "label": "Sat",
+        "label": "週六",
         "plays": 46
       }
     ],

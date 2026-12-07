@@ -21,10 +21,10 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
       <div>
         <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
           <Award className="h-4 w-4 text-yellow-300" />
-          <span>Collection & Milestones</span>
+          <span>收藏與里程碑</span>
         </div>
         <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
-          Depth, discovery & your shelf.
+          深度、新坑與你的桌遊櫃。
         </h2>
       </div>
 
@@ -37,13 +37,13 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
           className="rounded-2xl border border-white/20 bg-black/30 p-4 backdrop-blur-md"
         >
           <p className="text-[11px] font-bold tracking-wider text-yellow-200 uppercase">
-            {data.meta.year} H-Index
+            {data.meta.year} H 指數
           </p>
           <p className="font-display mt-1 text-5xl font-extrabold text-white">
             {hIndex}
           </p>
           <p className="mt-1 text-[11px] leading-snug text-white/75">
-            {hIndex} games played at least {hIndex} times each
+            有 {hIndex} 款遊戲各玩至少 {hIndex} 場
           </p>
         </motion.div>
 
@@ -54,13 +54,13 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
           className="rounded-2xl border border-white/20 bg-black/30 p-4 backdrop-blur-md"
         >
           <p className="text-[11px] font-bold tracking-wider text-pink-200 uppercase">
-            New-to-You
+            首玩新遊戲
           </p>
           <p className="font-display mt-1 text-5xl font-extrabold text-white">
             {newToYouCount}
           </p>
           <p className="mt-1 text-[11px] leading-snug text-white/75">
-            {newToYouPercentage}% of games you played were brand new
+            今年玩過的遊戲有 {newToYouPercentage}% 是全新初體驗
           </p>
         </motion.div>
       </div>
@@ -82,13 +82,13 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
           )}
           <div className="min-w-0 flex-1">
             <div className="inline-flex items-center gap-1 text-[10px] font-bold tracking-wider text-amber-200 uppercase">
-              <Sparkles className="h-3 w-3" /> Top New Discovery
+              <Sparkles className="h-3 w-3" /> 年度最強新發現
             </div>
             <p className="truncate text-sm font-extrabold text-white">
               {topNewDiscovery.name}
             </p>
             <p className="text-xs text-white/80">
-              {topNewDiscovery.plays} plays · {topNewDiscovery.hours}h
+              {topNewDiscovery.plays} 場 · {topNewDiscovery.hours} 小時
             </p>
           </div>
         </motion.div>
@@ -98,7 +98,7 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
       {hIndexGames.length > 0 && (
         <div className="mt-2.5">
           <p className="mb-1.5 text-[11px] font-bold tracking-wider text-white/75 uppercase">
-            Your H-Index Club
+            H 指數俱樂部
           </p>
           <div className="flex flex-wrap gap-1.5">
             {hIndexGames.slice(0, 8).map((g) => (
@@ -118,10 +118,10 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
         <div className="mb-1.5 flex items-center justify-between text-xs font-bold">
           <span className="inline-flex items-center gap-1.5 text-white/90">
             <Box className="h-3.5 w-3.5 text-emerald-300" />
-            Owned vs. Borrowed Plays
+            自有 vs. 蹭團比例
           </span>
           <span className="text-[11px] text-white/70">
-            {totalOwnedCollection} in collection
+            共收藏 {totalOwnedCollection} 款
           </span>
         </div>
         <div className="flex h-3 w-full overflow-hidden rounded-full bg-white/15">
@@ -133,8 +133,8 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
           />
         </div>
         <div className="mt-1.5 flex justify-between text-[11px] font-semibold text-white/80">
-          <span>Owned: {ownedPlays} ({ownedPercentage}%)</span>
-          <span>Borrowed: {borrowedPlays} ({100 - ownedPercentage}%)</span>
+          <span>自有遊戲：{ownedPlays} 場 ({ownedPercentage}%)</span>
+          <span>蹭團／借玩：{borrowedPlays} 場 ({100 - ownedPercentage}%)</span>
         </div>
       </div>
     </div>

@@ -22,11 +22,16 @@ export function WeightSlide({ data }: { data: WrappedData }) {
 
       {/* Average Weight Hero */}
       <div className="my-3 rounded-2xl border border-white/20 bg-black/25 p-4 backdrop-blur-md">
-        <div className="flex items-baseline justify-between">
-          <span className="text-sm font-bold tracking-wider text-white/80">
-            依時數加權平均重度
-          </span>
-          <div className="font-display text-4xl font-extrabold text-emerald-300">
+        <div className="flex items-center justify-between gap-2">
+          <div className="min-w-0">
+            <p className="text-base font-bold leading-tight text-white">
+              平均重度
+            </p>
+            <p className="mt-0.5 text-xs font-medium text-white/65">
+              依遊玩時數加權
+            </p>
+          </div>
+          <div className="font-display shrink-0 whitespace-nowrap text-4xl font-extrabold text-emerald-300">
             {averageWeight.toFixed(2)}
             <span className="text-base font-semibold text-white/60"> / 5.0</span>
           </div>

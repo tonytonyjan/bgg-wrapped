@@ -53,37 +53,35 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
 
         <div className="relative z-10">
           {/* Card Header */}
-          <div className="flex items-center justify-between">
-            <div>
-              <p className="text-[10px] font-bold tracking-widest text-amber-300 uppercase">
-                {data.meta.year} 桌遊年度回顧
-              </p>
-              <h2 className="font-display text-2xl font-extrabold text-white">
-                @{data.meta.username}
-              </h2>
-            </div>
-            <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-3 py-1 text-xs font-bold text-white">
+          <div className="flex items-center justify-between gap-2">
+            <p className="text-xs font-bold tracking-wider text-amber-300">
+              {data.meta.year} 桌遊年度回顧
+            </p>
+            <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-white/15 px-2.5 py-1 text-xs font-bold text-white">
               <span>{data.archetype.emoji}</span>
-              <span className="max-w-[130px] truncate">{data.archetype.title}</span>
+              <span>{data.archetype.title}</span>
             </span>
           </div>
+          <h2 className="font-display mt-1 truncate text-xl font-extrabold text-white sm:text-2xl">
+            @{data.meta.username}
+          </h2>
 
           {/* Key 4-Up Stats */}
           <div className="mt-4 grid grid-cols-4 gap-2">
             {[
               { label: '總場次', value: String(data.overview.totalPlays) },
-              { label: '總時數', value: `${data.overview.totalHours}h` },
+              { label: '總時數', value: String(data.overview.totalHours) },
               { label: '款遊戲', value: String(data.overview.uniqueGames) },
               { label: 'H 指數', value: String(data.milestones.hIndex) },
             ].map((s) => (
               <div
                 key={s.label}
-                className="rounded-xl border border-white/15 bg-black/30 p-2 text-center"
+                className="rounded-xl border border-white/15 bg-black/30 px-1.5 py-2.5 text-center"
               >
-                <p className="font-display text-lg font-extrabold text-white">
+                <p className="font-display text-base font-extrabold tabular-nums text-white sm:text-lg">
                   {s.value}
                 </p>
-                <p className="text-[10px] font-semibold text-white/65">
+                <p className="mt-0.5 text-xs font-semibold text-white/75">
                   {s.label}
                 </p>
               </div>
@@ -91,9 +89,9 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
           </div>
 
           {/* Top Games Showcase */}
-          <div className="mt-4 space-y-2">
+          <div className="mt-4 space-y-2.5">
             {topByPlays && (
-              <div className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-2.5">
+              <div className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-3">
                 {resolveAssetUrl(topByPlays.image) && (
                   <img
                     src={resolveAssetUrl(topByPlays.image)!}
@@ -102,21 +100,21 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
                   />
                 )}
                 <div className="min-w-0 flex-1">
-                  <p className="text-[10px] font-bold tracking-wider text-fuchsia-300 uppercase">
+                  <p className="text-xs font-bold tracking-wider text-fuchsia-300">
                     #1 最常開
                   </p>
-                  <p className="truncate text-sm font-extrabold text-white">
+                  <p className="truncate text-sm font-extrabold text-white sm:text-base">
                     {topByPlays.name}
                   </p>
                 </div>
-                <span className="font-display text-base font-extrabold text-amber-300">
+                <span className="font-display shrink-0 whitespace-nowrap text-base font-extrabold text-amber-300">
                   {topByPlays.plays} 場
                 </span>
               </div>
             )}
 
             {topByHours && !data.topGames.sameTopGame && (
-              <div className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-2.5">
+              <div className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 p-3">
                 {resolveAssetUrl(topByHours.image) && (
                   <img
                     src={resolveAssetUrl(topByHours.image)!}
@@ -125,22 +123,22 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
                   />
                 )}
                 <div className="min-w-0 flex-1">
-                  <p className="text-[10px] font-bold tracking-wider text-cyan-300 uppercase">
+                  <p className="text-xs font-bold tracking-wider text-cyan-300">
                     #1 玩最久
                   </p>
-                  <p className="truncate text-sm font-extrabold text-white">
+                  <p className="truncate text-sm font-extrabold text-white sm:text-base">
                     {topByHours.name}
                   </p>
                 </div>
-                <span className="font-display text-base font-extrabold text-cyan-200">
-                  {topByHours.hours}h
+                <span className="font-display shrink-0 whitespace-nowrap text-base font-extrabold text-cyan-200">
+                  {topByHours.hours} 小時
                 </span>
               </div>
             )}
           </div>
 
           {/* Footer Badges */}
-          <div className="mt-4 flex items-center justify-between border-t border-white/15 pt-3 text-[11px] font-semibold text-white/80">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-y-1 border-t border-white/15 pt-3 text-xs font-semibold text-white/85">
             <span>平均重度：{data.weightSpectrum.averageWeight.toFixed(2)}</span>
             {topLocation && <span>主場：{topLocation.name}</span>}
             <span>新坑：{data.milestones.newToYouCount} 款</span>
@@ -154,7 +152,7 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
           type="button"
           onClick={handleDownloadPng}
           disabled={downloading}
-          className="flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-extrabold text-zinc-950 shadow-xl transition hover:bg-amber-100 active:scale-[0.98] disabled:opacity-70 cursor-pointer"
+          className="flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 text-base font-extrabold text-zinc-950 shadow-xl transition hover:bg-amber-100 active:scale-[0.98] disabled:opacity-70 cursor-pointer"
         >
           {downloaded ? (
             <>
@@ -174,14 +172,14 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
         <button
           type="button"
           onClick={onReplay}
-          className="flex w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-black/25 px-6 py-3 text-xs font-bold text-white backdrop-blur-md transition hover:bg-black/40 cursor-pointer"
+          className="flex w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-black/25 px-6 py-3 text-sm font-bold text-white backdrop-blur-md transition hover:bg-black/40 cursor-pointer"
         >
-          <RotateCcw className="h-3.5 w-3.5" />
+          <RotateCcw className="h-4 w-4" />
           <span>再看一次 {data.meta.year} 年度回顧</span>
         </button>
 
-        <p className="flex items-center justify-center gap-1 text-center text-[11px] text-white/55">
-          <Sparkles className="h-3 w-3" />
+        <p className="flex items-center justify-center gap-1 text-center text-xs text-white/60">
+          <Sparkles className="h-3.5 w-3.5" />
           資料來源：BoardGameGeek
         </p>
       </div>

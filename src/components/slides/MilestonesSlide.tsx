@@ -19,11 +19,11 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
   return (
     <div className="flex flex-1 flex-col justify-between py-2">
       <div>
-        <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
+        <div className="inline-flex items-center gap-1.5 text-sm font-bold tracking-wider text-white/85">
           <Award className="h-4 w-4 text-yellow-300" />
           <span>收藏與里程碑</span>
         </div>
-        <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
+        <h2 className="font-display mt-1 text-2xl font-extrabold leading-tight sm:text-3xl">
           深度、新坑與你的桌遊櫃。
         </h2>
       </div>
@@ -36,13 +36,13 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
           transition={{ delay: 0.15 }}
           className="rounded-2xl border border-white/20 bg-black/30 p-4 backdrop-blur-md"
         >
-          <p className="text-[11px] font-bold tracking-wider text-yellow-200 uppercase">
+          <p className="text-xs font-bold tracking-wider text-yellow-200">
             {data.meta.year} H 指數
           </p>
           <p className="font-display mt-1 text-5xl font-extrabold text-white">
             {hIndex}
           </p>
-          <p className="mt-1 text-[11px] leading-snug text-white/75">
+          <p className="mt-1 text-xs leading-snug text-white/85">
             有 {hIndex} 款遊戲各玩至少 {hIndex} 場
           </p>
         </motion.div>
@@ -53,13 +53,13 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
           transition={{ delay: 0.22 }}
           className="rounded-2xl border border-white/20 bg-black/30 p-4 backdrop-blur-md"
         >
-          <p className="text-[11px] font-bold tracking-wider text-pink-200 uppercase">
+          <p className="text-xs font-bold tracking-wider text-pink-200">
             首玩新遊戲
           </p>
           <p className="font-display mt-1 text-5xl font-extrabold text-white">
             {newToYouCount}
           </p>
-          <p className="mt-1 text-[11px] leading-snug text-white/75">
+          <p className="mt-1 text-xs leading-snug text-white/85">
             今年玩過的遊戲有 {newToYouPercentage}% 是全新初體驗
           </p>
         </motion.div>
@@ -81,13 +81,13 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
             />
           )}
           <div className="min-w-0 flex-1">
-            <div className="inline-flex items-center gap-1 text-[10px] font-bold tracking-wider text-amber-200 uppercase">
-              <Sparkles className="h-3 w-3" /> 年度最強新發現
+            <div className="inline-flex items-center gap-1 text-xs font-bold tracking-wider text-amber-200">
+              <Sparkles className="h-3.5 w-3.5" /> 年度最強新發現
             </div>
-            <p className="truncate text-sm font-extrabold text-white">
+            <p className="truncate text-base font-extrabold text-white">
               {topNewDiscovery.name}
             </p>
-            <p className="text-xs text-white/80">
+            <p className="text-sm text-white/85">
               {topNewDiscovery.plays} 場 · {topNewDiscovery.hours} 小時
             </p>
           </div>
@@ -97,14 +97,14 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
       {/* H-Index Club Chips */}
       {hIndexGames.length > 0 && (
         <div className="mt-2.5">
-          <p className="mb-1.5 text-[11px] font-bold tracking-wider text-white/75 uppercase">
+          <p className="mb-1.5 text-xs font-bold tracking-wider text-white/85">
             H 指數俱樂部
           </p>
           <div className="flex flex-wrap gap-1.5">
             {hIndexGames.slice(0, 8).map((g) => (
               <span
                 key={g.id}
-                className="rounded-full border border-white/15 bg-black/25 px-2.5 py-1 text-[11px] font-semibold text-white/90"
+                className="rounded-full border border-white/15 bg-black/25 px-2.5 py-1 text-xs font-semibold text-white/95"
               >
                 {g.name} <span className="text-yellow-300">×{g.plays}</span>
               </span>
@@ -115,12 +115,12 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
 
       {/* Owned vs Borrowed Split */}
       <div className="mt-3 rounded-2xl border border-white/15 bg-black/25 p-3.5 backdrop-blur-md">
-        <div className="mb-1.5 flex items-center justify-between text-xs font-bold">
-          <span className="inline-flex items-center gap-1.5 text-white/90">
-            <Box className="h-3.5 w-3.5 text-emerald-300" />
+        <div className="mb-1.5 flex items-center justify-between text-sm font-bold">
+          <span className="inline-flex items-center gap-1.5 text-white/95">
+            <Box className="h-4 w-4 text-emerald-300" />
             自有 vs. 蹭團比例
           </span>
-          <span className="text-[11px] text-white/70">
+          <span className="text-xs text-white/80">
             共收藏 {totalOwnedCollection} 款
           </span>
         </div>
@@ -132,7 +132,7 @@ export function MilestonesSlide({ data }: { data: WrappedData }) {
             className="h-full bg-gradient-to-r from-emerald-400 to-lime-300"
           />
         </div>
-        <div className="mt-1.5 flex justify-between text-[11px] font-semibold text-white/80">
+        <div className="mt-1.5 flex justify-between text-xs font-semibold text-white/85">
           <span>自有遊戲：{ownedPlays} 場 ({ownedPercentage}%)</span>
           <span>蹭團／借玩：{borrowedPlays} 場 ({100 - ownedPercentage}%)</span>
         </div>

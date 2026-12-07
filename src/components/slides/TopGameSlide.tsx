@@ -15,11 +15,11 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
   return (
     <div className="flex flex-1 flex-col justify-between py-2">
       <div>
-        <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-amber-200 uppercase">
+        <div className="inline-flex items-center gap-1.5 text-sm font-bold tracking-wider text-amber-200">
           <Crown className="h-4 w-4" />
           <span>年度最愛榜首</span>
         </div>
-        <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
+        <h2 className="font-display mt-1 text-2xl font-extrabold leading-tight sm:text-3xl">
           {sameTopGame
             ? '一款神作稱霸全場。'
             : '兩款神作各領風騷。'}
@@ -35,8 +35,8 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
             transition={{ delay: 0.15 }}
             className="flex flex-col items-center rounded-2xl border border-white/25 bg-black/30 p-3 text-center backdrop-blur-md"
           >
-            <span className="inline-flex items-center gap-1 rounded-full bg-fuchsia-500/40 px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase">
-              <Flame className="h-3 w-3 text-amber-300" /> 最常開
+            <span className="inline-flex items-center gap-1 rounded-full bg-fuchsia-500/40 px-2.5 py-0.5 text-xs font-bold">
+              <Flame className="h-3.5 w-3.5 text-amber-300" /> 最常開
             </span>
             {resolveAssetUrl(topByPlays.image) && (
               <img
@@ -45,13 +45,13 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
                 className="mt-2.5 h-24 w-24 rounded-xl object-cover shadow-lg ring-2 ring-white/25"
               />
             )}
-            <p className="mt-2 line-clamp-2 text-sm font-extrabold leading-snug">
+            <p className="mt-2 line-clamp-2 text-sm font-extrabold leading-snug sm:text-base">
               {topByPlays.name}
             </p>
-            <p className="font-display mt-1 text-xl font-extrabold text-amber-300">
+            <p className="font-display mt-1 text-xl font-extrabold text-amber-300 sm:text-2xl">
               {topByPlays.plays} 場
             </p>
-            <p className="text-[11px] text-white/70">共 {topByPlays.hours} 小時</p>
+            <p className="text-xs text-white/80">共 {topByPlays.hours} 小時</p>
           </motion.div>
         )}
 
@@ -62,8 +62,8 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
             transition={{ delay: 0.25 }}
             className="flex flex-col items-center rounded-2xl border border-white/25 bg-black/30 p-3 text-center backdrop-blur-md"
           >
-            <span className="inline-flex items-center gap-1 rounded-full bg-cyan-500/40 px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase">
-              <Clock className="h-3 w-3 text-cyan-200" /> 玩最久
+            <span className="inline-flex items-center gap-1 rounded-full bg-cyan-500/40 px-2.5 py-0.5 text-xs font-bold">
+              <Clock className="h-3.5 w-3.5 text-cyan-200" /> 玩最久
             </span>
             {resolveAssetUrl(topByHours.image) && (
               <img
@@ -72,13 +72,13 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
                 className="mt-2.5 h-24 w-24 rounded-xl object-cover shadow-lg ring-2 ring-white/25"
               />
             )}
-            <p className="mt-2 line-clamp-2 text-sm font-extrabold leading-snug">
+            <p className="mt-2 line-clamp-2 text-sm font-extrabold leading-snug sm:text-base">
               {topByHours.name}
             </p>
-            <p className="font-display mt-1 text-xl font-extrabold text-cyan-200">
+            <p className="font-display mt-1 text-xl font-extrabold text-cyan-200 sm:text-2xl">
               {topByHours.hours} 小時
             </p>
-            <p className="text-[11px] text-white/70">共 {topByHours.plays} 場</p>
+            <p className="text-xs text-white/80">共 {topByHours.plays} 場</p>
           </motion.div>
         )}
       </div>
@@ -86,7 +86,7 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
       {/* Top 5 Toggleable Leaderboard */}
       <div className="mt-1">
         <div className="mb-2 flex items-center justify-between">
-          <span className="text-xs font-bold tracking-wider text-white/80 uppercase">
+          <span className="text-sm font-bold tracking-wider text-white/85">
             年度 Top 5 排行榜
           </span>
           <div
@@ -130,10 +130,10 @@ export function TopGameSlide({ data }: { data: WrappedData }) {
                   className="h-8 w-8 rounded-md object-cover"
                 />
               )}
-              <span className="flex-1 truncate text-xs font-semibold text-white">
+              <span className="flex-1 truncate text-sm font-semibold text-white">
                 {game.name}
               </span>
-              <span className="font-display text-xs font-extrabold text-amber-200 tabular-nums">
+              <span className="font-display shrink-0 text-sm font-extrabold text-amber-200 tabular-nums">
                 {tab === 'plays' ? `${game.plays} 場` : `${game.hours}h`}
               </span>
             </div>

@@ -14,7 +14,7 @@ export function CoverSlide({ data, onStart }: CoverSlideProps) {
         initial={{ opacity: 0, y: -12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.1 }}
-        className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-bold tracking-widest uppercase backdrop-blur-md"
+        className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-sm font-bold tracking-wider backdrop-blur-md"
       >
         <Sparkles className="h-3.5 w-3.5 text-amber-300" />
         <span>BoardGameGeek 桌遊年度回顧</span>
@@ -52,7 +52,7 @@ export function CoverSlide({ data, onStart }: CoverSlideProps) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.48 }}
-          className="mt-4 max-w-xs text-sm leading-relaxed text-white/85"
+          className="mt-4 max-w-xs text-base leading-relaxed text-white/90"
         >
           記錄{' '}
           <span className="font-bold text-white">@{data.meta.username}</span>{' '}

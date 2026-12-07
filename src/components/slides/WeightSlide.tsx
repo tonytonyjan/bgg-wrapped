@@ -11,11 +11,11 @@ export function WeightSlide({ data }: { data: WrappedData }) {
   return (
     <div className="flex flex-1 flex-col justify-between py-2">
       <div>
-        <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
+        <div className="inline-flex items-center gap-1.5 text-sm font-bold tracking-wider text-white/85">
           <Scale className="h-4 w-4 text-emerald-300" />
           <span>遊戲重度光譜</span>
         </div>
-        <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
+        <h2 className="font-display mt-1 text-2xl font-extrabold leading-tight sm:text-3xl">
           今年玩得有多燒腦？
         </h2>
       </div>
@@ -23,7 +23,7 @@ export function WeightSlide({ data }: { data: WrappedData }) {
       {/* Average Weight Hero */}
       <div className="my-3 rounded-2xl border border-white/20 bg-black/25 p-4 backdrop-blur-md">
         <div className="flex items-baseline justify-between">
-          <span className="text-xs font-bold tracking-wider text-white/75 uppercase">
+          <span className="text-sm font-bold tracking-wider text-white/80">
             加權平均重度
           </span>
           <div className="font-display text-4xl font-extrabold text-emerald-300">
@@ -38,7 +38,7 @@ export function WeightSlide({ data }: { data: WrappedData }) {
             const barHeight = Math.max(8, Math.round((bucket.percentage / maxPct) * 100));
             return (
               <div key={bucket.label} className="flex h-full flex-col items-center justify-end gap-1">
-                <span className="text-[10px] font-bold text-white/85 tabular-nums">
+                <span className="text-xs font-bold text-white/90 tabular-nums">
                   {bucket.percentage}%
                 </span>
                 <motion.div
@@ -47,7 +47,7 @@ export function WeightSlide({ data }: { data: WrappedData }) {
                   transition={{ delay: 0.2 + idx * 0.08, duration: 0.5 }}
                   className="w-full rounded-t-lg bg-gradient-to-t from-emerald-400 to-cyan-200"
                 />
-                <span className="text-[10px] font-semibold text-white/75 text-center leading-tight">
+                <span className="text-xs font-semibold text-white/85 text-center leading-tight">
                   {bucket.label}
                 </span>
               </div>
@@ -65,8 +65,8 @@ export function WeightSlide({ data }: { data: WrappedData }) {
             transition={{ delay: 0.35 }}
             className="flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-3 text-center backdrop-blur-md"
           >
-            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-400/25 px-2.5 py-0.5 text-[10px] font-bold uppercase text-emerald-200">
-              <Feather className="h-3 w-3" /> 最輕快小品
+            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-400/25 px-2.5 py-0.5 text-xs font-bold text-emerald-200">
+              <Feather className="h-3.5 w-3.5" /> 最輕快小品
             </span>
             {resolveAssetUrl(lightestGame.image) && (
               <img
@@ -75,10 +75,10 @@ export function WeightSlide({ data }: { data: WrappedData }) {
                 className="mt-2 h-20 w-20 rounded-xl object-cover shadow-md ring-1 ring-white/25"
               />
             )}
-            <p className="mt-2 line-clamp-2 text-xs font-extrabold leading-snug">
+            <p className="mt-2 line-clamp-2 text-sm font-extrabold leading-snug">
               {lightestGame.name}
             </p>
-            <p className="font-display mt-1 text-lg font-extrabold text-emerald-200">
+            <p className="font-display mt-1 text-xl font-extrabold text-emerald-200">
               {lightestGame.weight.toFixed(2)}
             </p>
           </motion.div>
@@ -91,8 +91,8 @@ export function WeightSlide({ data }: { data: WrappedData }) {
             transition={{ delay: 0.42 }}
             className="flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-3 text-center backdrop-blur-md"
           >
-            <span className="inline-flex items-center gap-1 rounded-full bg-rose-500/35 px-2.5 py-0.5 text-[10px] font-bold uppercase text-rose-200">
-              <Brain className="h-3 w-3" /> 最燒腦重策
+            <span className="inline-flex items-center gap-1 rounded-full bg-rose-500/35 px-2.5 py-0.5 text-xs font-bold text-rose-200">
+              <Brain className="h-3.5 w-3.5" /> 最燒腦重策
             </span>
             {resolveAssetUrl(heaviestGame.image) && (
               <img
@@ -101,10 +101,10 @@ export function WeightSlide({ data }: { data: WrappedData }) {
                 className="mt-2 h-20 w-20 rounded-xl object-cover shadow-md ring-1 ring-white/25"
               />
             )}
-            <p className="mt-2 line-clamp-2 text-xs font-extrabold leading-snug">
+            <p className="mt-2 line-clamp-2 text-sm font-extrabold leading-snug">
               {heaviestGame.name}
             </p>
-            <p className="font-display mt-1 text-lg font-extrabold text-rose-200">
+            <p className="font-display mt-1 text-xl font-extrabold text-rose-200">
               {heaviestGame.weight.toFixed(2)}
             </p>
           </motion.div>

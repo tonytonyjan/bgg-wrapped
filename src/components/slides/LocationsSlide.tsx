@@ -10,11 +10,11 @@ export function LocationsSlide({ data }: { data: WrappedData }) {
   return (
     <div className="flex flex-1 flex-col justify-between py-2">
       <div>
-        <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
+        <div className="inline-flex items-center gap-1.5 text-sm font-bold tracking-wider text-white/85">
           <MapPin className="h-4 w-4 text-cyan-300" />
           <span>你的桌遊主場</span>
         </div>
-        <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
+        <h2 className="font-display mt-1 text-2xl font-extrabold leading-tight sm:text-3xl">
           歡樂開團的秘密基地。
         </h2>
       </div>
@@ -46,9 +46,9 @@ export function LocationsSlide({ data }: { data: WrappedData }) {
 
       {/* Top Venues Bar List */}
       <div className="space-y-2.5">
-        <div className="flex items-center justify-between text-xs font-bold tracking-wider text-white/75 uppercase">
+        <div className="flex items-center justify-between text-sm font-bold tracking-wider text-white/85">
           <span>熱門開團據點</span>
-          <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] text-white">
+          <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs text-white">
             共 {totalUniqueLocations} 個地點
           </span>
         </div>
@@ -61,7 +61,7 @@ export function LocationsSlide({ data }: { data: WrappedData }) {
                 key={loc.name}
                 className="rounded-2xl border border-white/15 bg-black/25 p-3 backdrop-blur-md"
               >
-                <div className="mb-1.5 flex items-center justify-between text-xs font-bold">
+                <div className="mb-1.5 flex items-center justify-between text-sm font-bold">
                   <span className="truncate pr-2 text-white">
                     {idx + 1}. {loc.name}
                   </span>

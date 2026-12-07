@@ -181,35 +181,35 @@ export function StoryShell({ username, year, slides }: StoryShellProps) {
             })}
           </div>
 
-          <div className="flex items-center justify-between text-xs font-semibold tracking-wide text-white/85">
-            <div className="flex items-center gap-2 rounded-full bg-black/25 px-3 py-1 backdrop-blur-md">
-              <span className="h-2 w-2 rounded-full bg-emerald-400" />
-              <span>@{username}</span>
-              <span className="text-white/50">·</span>
-              <span>{year}</span>
+          <div className="flex items-center justify-between gap-2 text-xs font-semibold tracking-wide text-white/90">
+            <div className="flex min-w-0 items-center gap-1.5 rounded-full bg-black/25 px-2.5 py-1 backdrop-blur-md">
+              <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-400" />
+              <span className="truncate">@{username}</span>
+              <span className="shrink-0 text-white/50">·</span>
+              <span className="shrink-0">{year}</span>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex shrink-0 items-center gap-1.5">
               <button
                 type="button"
                 data-interactive="true"
                 onClick={() => setAutoPlay((v) => !v)}
-                className="flex items-center gap-1.5 rounded-full bg-black/25 px-3 py-1 text-white/90 backdrop-blur-md transition hover:bg-black/40 cursor-pointer"
+                className="flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full bg-black/25 px-2.5 py-1 text-white/95 backdrop-blur-md transition hover:bg-black/40 cursor-pointer"
                 title="切換自動播放 (空白鍵)"
               >
                 {autoPlay ? (
                   <>
-                    <Pause className="h-3.5 w-3.5" />
-                    <span>自動播放</span>
+                    <Pause className="h-3.5 w-3.5 shrink-0" />
+                    <span>暫停</span>
                   </>
                 ) : (
                   <>
-                    <Play className="h-3.5 w-3.5" />
-                    <span>自動播放</span>
+                    <Play className="h-3.5 w-3.5 shrink-0" />
+                    <span>播放</span>
                   </>
                 )}
               </button>
-              <span className="rounded-full bg-black/25 px-2.5 py-1 tabular-nums text-white/80 backdrop-blur-md">
+              <span className="shrink-0 whitespace-nowrap rounded-full bg-black/25 px-2.5 py-1 tabular-nums text-white/85 backdrop-blur-md">
                 {currentIndex + 1}/{total}
               </span>
             </div>
@@ -235,7 +235,7 @@ export function StoryShell({ username, year, slides }: StoryShellProps) {
 
         {/* Subtle Bottom Tap Hint on First Slide */}
         {currentIndex > 0 && currentIndex < total - 1 && (
-          <div className="pointer-events-none relative z-20 flex justify-center pb-3 text-[11px] font-medium text-white/45">
+          <div className="pointer-events-none relative z-20 flex justify-center pb-3 text-xs font-medium text-white/55">
             點擊畫面或使用 ← → 方向鍵切換
           </div>
         )}

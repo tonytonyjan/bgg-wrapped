@@ -24,11 +24,11 @@ export function CalendarSlide({ data }: { data: WrappedData }) {
   return (
     <div className="flex flex-1 flex-col justify-between py-2">
       <div>
-        <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-widest text-white/80 uppercase">
+        <div className="inline-flex items-center gap-1.5 text-sm font-bold tracking-wider text-white/85">
           <Calendar className="h-4 w-4 text-amber-300" />
           <span>開團時間節奏</span>
         </div>
-        <h2 className="font-display mt-1 text-3xl font-extrabold leading-tight">
+        <h2 className="font-display mt-1 text-2xl font-extrabold leading-tight sm:text-3xl">
           哪時候骰運最旺？
         </h2>
       </div>
@@ -36,40 +36,40 @@ export function CalendarSlide({ data }: { data: WrappedData }) {
       {/* 3 Quick Rhythm Stats */}
       <div className="my-3 grid grid-cols-3 gap-2">
         <div className="rounded-2xl border border-white/15 bg-black/25 p-3 text-center backdrop-blur-md">
-          <p className="text-[10px] font-bold tracking-wider text-white/65 uppercase">
+          <p className="text-xs font-bold text-white/75">
             最熱血月份
           </p>
           <p className="font-display mt-1 text-2xl font-extrabold text-amber-300">
             {busiestMonth.label}
           </p>
-          <p className="text-[11px] text-white/75">{busiestMonth.plays} 場</p>
+          <p className="text-xs text-white/80">{busiestMonth.plays} 場</p>
         </div>
 
         <div className="rounded-2xl border border-white/15 bg-black/25 p-3 text-center backdrop-blur-md">
-          <p className="text-[10px] font-bold tracking-wider text-white/65 uppercase">
+          <p className="text-xs font-bold text-white/75">
             最愛開團日
           </p>
           <p className="font-display mt-1 text-2xl font-extrabold text-pink-200">
             {favoriteWeekday.label}
           </p>
-          <p className="text-[11px] text-white/75">{favoriteWeekday.plays} 場</p>
+          <p className="text-xs text-white/80">{favoriteWeekday.plays} 場</p>
         </div>
 
         <div className="rounded-2xl border border-white/15 bg-black/25 p-3 text-center backdrop-blur-md">
-          <p className="text-[10px] font-bold tracking-wider text-white/65 uppercase">
+          <p className="text-xs font-bold text-white/75">
             最長連開
           </p>
           <p className="font-display mt-1 flex items-center justify-center gap-1 text-2xl font-extrabold text-orange-300">
             <Flame className="h-4 w-4" />
             {longestStreakDays}天
           </p>
-          <p className="text-[11px] text-white/75">連續開團</p>
+          <p className="text-xs text-white/80">連續開團</p>
         </div>
       </div>
 
       {/* Monthly Bar Sparkline */}
       <div className="rounded-2xl border border-white/15 bg-black/25 p-3.5 backdrop-blur-md">
-        <p className="mb-2 text-[11px] font-bold tracking-wider text-white/75 uppercase">
+        <p className="mb-2 text-xs font-bold tracking-wider text-white/85">
           每月開團走勢
         </p>
         <div className="grid grid-cols-12 items-end gap-1 h-16">
@@ -97,7 +97,7 @@ export function CalendarSlide({ data }: { data: WrappedData }) {
 
       {/* 52-Week Play Heatmap */}
       <div className="mt-2.5 rounded-2xl border border-white/15 bg-black/25 p-3 backdrop-blur-md">
-        <div className="mb-1.5 flex items-center justify-between text-[10px] font-bold tracking-wider text-white/70 uppercase">
+        <div className="mb-1.5 flex items-center justify-between text-xs font-bold tracking-wider text-white/80">
           <span>{data.meta.year} 開團足跡</span>
           <span className="inline-flex items-center gap-1">
             少
@@ -127,14 +127,14 @@ export function CalendarSlide({ data }: { data: WrappedData }) {
           className="mt-2.5 flex items-center justify-between rounded-2xl border border-amber-300/35 bg-amber-400/15 px-4 py-3 backdrop-blur-md"
         >
           <div className="min-w-0 pr-3">
-            <div className="flex items-center gap-1.5 text-[11px] font-bold tracking-wider text-amber-200 uppercase">
+            <div className="flex items-center gap-1.5 text-xs font-bold tracking-wider text-amber-200">
               <Zap className="h-3.5 w-3.5" />
               <span>單日最狂馬拉松</span>
             </div>
-            <p className="mt-0.5 text-sm font-extrabold text-white">
+            <p className="mt-0.5 text-base font-extrabold text-white">
               {marathonDay.date}
             </p>
-            <p className="truncate text-[11px] text-white/80">
+            <p className="truncate text-xs text-white/85">
               {marathonDay.games.join(', ')}
             </p>
           </div>
@@ -143,7 +143,7 @@ export function CalendarSlide({ data }: { data: WrappedData }) {
               <Trophy className="h-4 w-4" />
               {marathonDay.hours}h
             </span>
-            <span className="text-[11px] text-white/75">
+            <span className="text-xs text-white/80">
               {marathonDay.plays} 場
             </span>
           </div>

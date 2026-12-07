@@ -2,7 +2,7 @@ name: Deploy BGG Wrapped to GitHub Pages
 
 on:
   push:
-    branches: ['main']
+    branches: ['main', 'master']
   workflow_dispatch:
   schedule:
     # Refresh every Sunday at 00:00 UTC

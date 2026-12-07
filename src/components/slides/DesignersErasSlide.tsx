@@ -29,14 +29,14 @@ export function DesignersErasSlide({ data }: { data: WrappedData }) {
           className="my-3 rounded-3xl border border-white/25 bg-black/30 p-4 backdrop-blur-md"
         >
           <p className="text-xs font-bold tracking-wider text-fuchsia-200">
-            #1 最常玩的設計師
+            #1 玩最久的設計師
           </p>
           <h3 className="font-display mt-1 text-2xl font-extrabold text-white sm:text-3xl">
             {topDesigner.name}
           </h3>
           <p className="mt-1 text-sm font-semibold text-white/85">
-            共 {topDesigner.plays} 場（橫跨 {topDesigner.uniqueGames}{' '}
-            款作品）· 代表作{' '}
+            共 {topDesigner.hours} 小時（{topDesigner.plays} 場 · 橫跨{' '}
+            {topDesigner.uniqueGames} 款作品）· 代表作{' '}
             <span className="text-amber-200">{topDesigner.topGame}</span>
           </p>
 
@@ -47,7 +47,7 @@ export function DesignersErasSlide({ data }: { data: WrappedData }) {
                   key={d.name}
                   className="rounded-full bg-white/12 px-2.5 py-0.5 text-xs font-semibold text-white/95"
                 >
-                  #{idx + 2} {d.name} ({d.plays})
+                  #{idx + 2} {d.name} ({d.hours}h)
                 </span>
               ))}
             </div>

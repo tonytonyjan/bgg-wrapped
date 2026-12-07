@@ -2,7 +2,7 @@
   "meta": {
     "username": "tonytonyjan",
     "year": 2026,
-    "generatedAt": "2026-12-07T15:27:11.127Z",
+    "generatedAt": "2026-12-07T15:43:07.497Z",
     "expansionsExcludedCount": 3
   },
   "overview": {
@@ -2486,39 +2486,44 @@
   "designersAndEras": {
     "topDesigners": [
       {
-        "name": "Eric Olsen",
-        "plays": 16,
-        "minutes": 330,
-        "uniqueGames": 1,
-        "topGame": "Flip 7"
+        "name": "Uwe Rosenberg",
+        "plays": 5,
+        "minutes": 870,
+        "hours": 14.5,
+        "uniqueGames": 2,
+        "topGame": "A Feast for Odin"
       },
       {
-        "name": "Johan Benvenuto",
-        "plays": 16,
-        "minutes": 330,
+        "name": "Nikki Valens",
+        "plays": 5,
+        "minutes": 840,
+        "hours": 14,
         "uniqueGames": 1,
-        "topGame": "Harmonies"
+        "topGame": "Mansions of Madness: Second Edition"
       },
       {
-        "name": "Alexi Piovesan",
-        "plays": 15,
-        "minutes": 135,
+        "name": "Tomáš Holek",
+        "plays": 3,
+        "minutes": 690,
+        "hours": 11.5,
         "uniqueGames": 1,
-        "topGame": "Take Time"
+        "topGame": "SETI: Search for Extraterrestrial Intelligence"
       },
       {
-        "name": "Julien Prothière",
-        "plays": 15,
-        "minutes": 135,
+        "name": "Judson Cowan",
+        "plays": 4,
+        "minutes": 600,
+        "hours": 10,
         "uniqueGames": 1,
-        "topGame": "Take Time"
+        "topGame": "Deep Regrets"
       },
       {
-        "name": "Thomas Sing",
-        "plays": 14,
-        "minutes": 180,
+        "name": "Klaus Teuber",
+        "plays": 6,
+        "minutes": 480,
+        "hours": 8,
         "uniqueGames": 1,
-        "topGame": "The Crew: Mission Deep Sea"
+        "topGame": "Catan"
       }
     ],
     "oldestGame": {

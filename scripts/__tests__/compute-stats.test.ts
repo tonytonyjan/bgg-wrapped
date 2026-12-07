@@ -156,6 +156,9 @@ describe('computeWrappedStats', () => {
     expect(res.locations.topLocations[0].name).toBe('Home');
 
     expect(res.designersAndEras.topDesigners[0].name).toBe('Vital Lacerda');
+    expect(res.designersAndEras.topDesigners[0].minutes).toBe(380);
+    expect(res.designersAndEras.topDesigners[0].hours).toBe(6.3);
+    expect(res.designersAndEras.topDesigners[0].topGame).toBe('Vintage Classic');
     expect(res.designersAndEras.oldestGame?.name).toBe('Vintage Classic');
     expect(res.designersAndEras.newestGame?.name).toBe('Heavy Euro');
   });

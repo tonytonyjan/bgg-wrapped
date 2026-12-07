@@ -497,7 +497,7 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
   const ownedPercentage =
     totalPlays > 0 ? Math.round((ownedPlays / totalPlays) * 100) : 0;
 
-  // Designers & Eras
+  // Designers & Eras (ranked by playing hours)
   const designerAgg = new Map<
     string,
     { plays: number; minutes: number; games: Map<string, number> }
@@ -509,19 +509,19 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
       if (entry) {
         entry.plays += g.plays;
         entry.minutes += g.minutes;
-        entry.games.set(g.name, (entry.games.get(g.name) ?? 0) + g.plays);
+        entry.games.set(g.name, (entry.games.get(g.name) ?? 0) + g.minutes);
       } else {
         designerAgg.set(designer, {
           plays: g.plays,
           minutes: g.minutes,
-          games: new Map([[g.name, g.plays]]),
+          games: new Map([[g.name, g.minutes]]),
         });
       }
     }
   }
 
   const topDesigners: DesignerStat[] = Array.from(designerAgg.entries())
-    .sort((a, b) => b[1].plays - a[1].plays || b[1].minutes - a[1].minutes)
+    .sort((a, b) => b[1].minutes - a[1].minutes || b[1].plays - a[1].plays)
     .slice(0, 5)
     .map(([name, val]) => {
       const topGame =
@@ -530,6 +530,7 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
         name,
         plays: val.plays,
         minutes: val.minutes,
+        hours: round1(val.minutes / 60),
         uniqueGames: val.games.size,
         topGame,
       };

@@ -82,6 +82,7 @@ export interface DesignerStat {
   name: string;
   plays: number;
   minutes: number;
+  hours: number;
   uniqueGames: number;
   topGame: string;
 }

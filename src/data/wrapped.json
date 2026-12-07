@@ -1,0 +1,2557 @@
+{
+  "meta": {
+    "username": "tonytonyjan",
+    "year": 2026,
+    "generatedAt": "2026-12-07T14:15:21.901Z",
+    "expansionsExcludedCount": 3
+  },
+  "overview": {
+    "totalPlays": 275,
+    "uniqueGames": 67,
+    "totalMinutes": 12625,
+    "totalHours": 210.4,
+    "avgPlayMinutes": 46,
+    "totalDaysPlayed": 109,
+    "timeComparisons": [
+      {
+        "label": "Extended LOTR trilogies",
+        "value": "18.5×",
+        "emoji": "🧙"
+      },
+      {
+        "label": "Flights from Taipei to Tokyo",
+        "value": "65.8×",
+        "emoji": "✈️"
+      },
+      {
+        "label": "Full 8-hour workdays",
+        "value": "26.3",
+        "emoji": "⚡"
+      }
+    ]
+  },
+  "topGames": {
+    "byPlays": [
+      {
+        "id": 420087,
+        "name": "Flip 7",
+        "plays": 16,
+        "minutes": 330,
+        "hours": 5.5,
+        "weight": 1.04,
+        "yearPublished": 2024,
+        "image": "images/games/420087.jpg",
+        "owned": true,
+        "isNewToYou": false,
+        "designers": [
+          "Eric Olsen"
+        ]
+      },
+      {
+        "id": 414317,
+        "name": "Harmonies",
+        "plays": 16,
+        "minutes": 330,
+        "hours": 5.5,
+        "weight": 2.01,
+        "yearPublished": 2024,
+        "image": "images/games/414317.png",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Johan Benvenuto"
+        ]
+      },
+      {
+        "id": 440540,
+        "name": "Take Time",
+        "plays": 15,
+        "minutes": 135,
+        "hours": 2.3,
+        "weight": 1.79,
+        "yearPublished": 2025,
+        "image": "images/games/440540.png",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Alexi Piovesan",
+          "Julien Prothière"
+        ]
+      },
+      {
+        "id": 324856,
+        "name": "The Crew: Mission Deep Sea",
+        "plays": 14,
+        "minutes": 180,
+        "hours": 3,
+        "weight": 2.06,
+        "yearPublished": 2021,
+        "image": "images/games/324856.jpg",
+        "owned": true,
+        "isNewToYou": false,
+        "designers": [
+          "Thomas Sing"
+        ]
+      },
+      {
+        "id": 446497,
+        "name": "Hot Streak",
+        "plays": 13,
+        "minutes": 375,
+        "hours": 6.3,
+        "weight": 1.22,
+        "yearPublished": 2025,
+        "image": "images/games/446497.jpg",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Jon Perry"
+        ]
+      }
+    ],
+    "byHours": [
+      {
+        "id": 205059,
+        "name": "Mansions of Madness: Second Edition",
+        "plays": 5,
+        "minutes": 840,
+        "hours": 14,
+        "weight": 2.69,
+        "yearPublished": 2016,
+        "image": "images/games/205059.jpg",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Nikki Valens"
+        ]
+      },
+      {
+        "id": 418059,
+        "name": "SETI: Search for Extraterrestrial Intelligence",
+        "plays": 3,
+        "minutes": 690,
+        "hours": 11.5,
+        "weight": 3.84,
+        "yearPublished": 2024,
+        "image": "images/games/418059.jpg",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Tomáš Holek"
+        ]
+      },
+      {
+        "id": 177736,
+        "name": "A Feast for Odin",
+        "plays": 3,
+        "minutes": 630,
+        "hours": 10.5,
+        "weight": 3.87,
+        "yearPublished": 2016,
+        "image": "images/games/177736.png",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Uwe Rosenberg"
+        ]
+      },
+      {
+        "id": 397931,
+        "name": "Deep Regrets",
+        "plays": 4,
+        "minutes": 600,
+        "hours": 10,
+        "weight": 2.35,
+        "yearPublished": 2025,
+        "image": "images/games/397931.jpg",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Judson Cowan"
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Catan",
+        "plays": 6,
+        "minutes": 480,
+        "hours": 8,
+        "weight": 2.28,
+        "yearPublished": 1995,
+        "image": "images/games/13.png",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Klaus Teuber"
+        ]
+      }
+    ],
+    "sameTopGame": false
+  },
+  "archetype": {
+    "title": "Co-op Storyteller",
+    "tagline": "Together against the box — win or lose as one.",
+    "description": "Narrative tension, tactical teamwork, and unforgettable shared moments define your tabletop year.",
+    "emoji": "🗺️",
+    "accentFrom": "#8b5cf6",
+    "accentTo": "#06b6d4",
+    "topMechanics": [
+      {
+        "name": "Hand Management",
+        "plays": 99,
+        "percentage": 36
+      },
+      {
+        "name": "Set Collection",
+        "plays": 97,
+        "percentage": 35
+      },
+      {
+        "name": "Open Drafting",
+        "plays": 63,
+        "percentage": 23
+      },
+      {
+        "name": "Cooperative Game",
+        "plays": 59,
+        "percentage": 21
+      },
+      {
+        "name": "Communication Limits",
+        "plays": 54,
+        "percentage": 20
+      }
+    ],
+    "topCategories": [
+      {
+        "name": "Card Game",
+        "plays": 165,
+        "percentage": 60
+      },
+      {
+        "name": "Party Game",
+        "plays": 75,
+        "percentage": 27
+      },
+      {
+        "name": "Animals",
+        "plays": 62,
+        "percentage": 23
+      },
+      {
+        "name": "Puzzle",
+        "plays": 49,
+        "percentage": 18
+      },
+      {
+        "name": "Economic",
+        "plays": 31,
+        "percentage": 11
+      }
+    ],
+    "avgWeight": 1.77
+  },
+  "weightSpectrum": {
+    "averageWeight": 1.77,
+    "distribution": [
+      {
+        "label": "Light",
+        "range": "1.0–1.8",
+        "plays": 160,
+        "percentage": 58
+      },
+      {
+        "label": "Med-Light",
+        "range": "1.8–2.4",
+        "plays": 86,
+        "percentage": 31
+      },
+      {
+        "label": "Medium",
+        "range": "2.4–3.1",
+        "plays": 11,
+        "percentage": 4
+      },
+      {
+        "label": "Med-Heavy",
+        "range": "3.1–3.8",
+        "plays": 5,
+        "percentage": 2
+      },
+      {
+        "label": "Heavy",
+        "range": "3.8–5.0",
+        "plays": 13,
+        "percentage": 5
+      }
+    ],
+    "lightestGame": {
+      "id": 411982,
+      "name": "ito Rainbow",
+      "plays": 12,
+      "minutes": 120,
+      "hours": 2,
+      "weight": 1,
+      "yearPublished": 2022,
+      "image": "images/games/411982.png",
+      "owned": true,
+      "isNewToYou": true,
+      "designers": [
+        "326"
+      ]
+    },
+    "heaviestGame": {
+      "id": 177736,
+      "name": "A Feast for Odin",
+      "plays": 3,
+      "minutes": 630,
+      "hours": 10.5,
+      "weight": 3.87,
+      "yearPublished": 2016,
+      "image": "images/games/177736.png",
+      "owned": true,
+      "isNewToYou": true,
+      "designers": [
+        "Uwe Rosenberg"
+      ]
+    }
+  },
+  "calendar": {
+    "busiestMonth": {
+      "month": 8,
+      "label": "Aug",
+      "plays": 50,
+      "minutes": 1830
+    },
+    "favoriteWeekday": {
+      "day": 0,
+      "label": "Sun",
+      "plays": 87
+    },
+    "longestStreakDays": 6,
+    "longestStreakRange": "2026-08-22 → 2026-08-27",
+    "marathonDay": {
+      "date": "2026-10-25",
+      "plays": 4,
+      "minutes": 270,
+      "hours": 4.5,
+      "games": [
+        "The Crew: Mission Deep Sea",
+        "Root"
+      ]
+    },
+    "monthlyPlays": [
+      {
+        "month": 1,
+        "label": "Jan",
+        "plays": 36,
+        "minutes": 1140
+      },
+      {
+        "month": 2,
+        "label": "Feb",
+        "plays": 2,
+        "minutes": 160
+      },
+      {
+        "month": 3,
+        "label": "Mar",
+        "plays": 12,
+        "minutes": 540
+      },
+      {
+        "month": 4,
+        "label": "Apr",
+        "plays": 13,
+        "minutes": 600
+      },
+      {
+        "month": 5,
+        "label": "May",
+        "plays": 31,
+        "minutes": 1530
+      },
+      {
+        "month": 6,
+        "label": "Jun",
+        "plays": 22,
+        "minutes": 1125
+      },
+      {
+        "month": 7,
+        "label": "Jul",
+        "plays": 35,
+        "minutes": 1155
+      },
+      {
+        "month": 8,
+        "label": "Aug",
+        "plays": 50,
+        "minutes": 1830
+      },
+      {
+        "month": 9,
+        "label": "Sep",
+        "plays": 18,
+        "minutes": 1095
+      },
+      {
+        "month": 10,
+        "label": "Oct",
+        "plays": 33,
+        "minutes": 1440
+      },
+      {
+        "month": 11,
+        "label": "Nov",
+        "plays": 17,
+        "minutes": 1710
+      },
+      {
+        "month": 12,
+        "label": "Dec",
+        "plays": 6,
+        "minutes": 300
+      }
+    ],
+    "weekdayPlays": [
+      {
+        "day": 0,
+        "label": "Sun",
+        "plays": 87
+      },
+      {
+        "day": 1,
+        "label": "Mon",
+        "plays": 12
+      },
+      {
+        "day": 2,
+        "label": "Tue",
+        "plays": 48
+      },
+      {
+        "day": 3,
+        "label": "Wed",
+        "plays": 26
+      },
+      {
+        "day": 4,
+        "label": "Thu",
+        "plays": 36
+      },
+      {
+        "day": 5,
+        "label": "Fri",
+        "plays": 20
+      },
+      {
+        "day": 6,
+        "label": "Sat",
+        "plays": 46
+      }
+    ],
+    "dailyHeatmap": [
+      {
+        "date": "2026-01-01",
+        "plays": 3,
+        "minutes": 75
+      },
+      {
+        "date": "2026-01-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-03",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-04",
+        "plays": 12,
+        "minutes": 105
+      },
+      {
+        "date": "2026-01-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-07",
+        "plays": 3,
+        "minutes": 60
+      },
+      {
+        "date": "2026-01-08",
+        "plays": 3,
+        "minutes": 90
+      },
+      {
+        "date": "2026-01-09",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-11",
+        "plays": 8,
+        "minutes": 210
+      },
+      {
+        "date": "2026-01-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-17",
+        "plays": 1,
+        "minutes": 180
+      },
+      {
+        "date": "2026-01-18",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-22",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-23",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-24",
+        "plays": 1,
+        "minutes": 180
+      },
+      {
+        "date": "2026-01-25",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-26",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-28",
+        "plays": 2,
+        "minutes": 90
+      },
+      {
+        "date": "2026-01-29",
+        "plays": 3,
+        "minutes": 150
+      },
+      {
+        "date": "2026-01-30",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-01-31",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-01",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-03",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-07",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-08",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-09",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-11",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-15",
+        "plays": 1,
+        "minutes": 120
+      },
+      {
+        "date": "2026-02-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-18",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-19",
+        "plays": 1,
+        "minutes": 40
+      },
+      {
+        "date": "2026-02-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-22",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-23",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-24",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-25",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-26",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-02-28",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-01",
+        "plays": 3,
+        "minutes": 210
+      },
+      {
+        "date": "2026-03-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-03",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-07",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-08",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-09",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-11",
+        "plays": 3,
+        "minutes": 90
+      },
+      {
+        "date": "2026-03-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-18",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-21",
+        "plays": 1,
+        "minutes": 180
+      },
+      {
+        "date": "2026-03-22",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-23",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-24",
+        "plays": 5,
+        "minutes": 60
+      },
+      {
+        "date": "2026-03-25",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-26",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-28",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-29",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-30",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-03-31",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-01",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-03",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-07",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-08",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-04-09",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-11",
+        "plays": 4,
+        "minutes": 210
+      },
+      {
+        "date": "2026-04-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-15",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-04-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-18",
+        "plays": 4,
+        "minutes": 210
+      },
+      {
+        "date": "2026-04-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-22",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-23",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-24",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-25",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-26",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-28",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-04-29",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-04-30",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-01",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-02",
+        "plays": 1,
+        "minutes": 240
+      },
+      {
+        "date": "2026-05-03",
+        "plays": 2,
+        "minutes": 270
+      },
+      {
+        "date": "2026-05-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-05",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-05-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-07",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-08",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-09",
+        "plays": 2,
+        "minutes": 90
+      },
+      {
+        "date": "2026-05-10",
+        "plays": 4,
+        "minutes": 90
+      },
+      {
+        "date": "2026-05-11",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-12",
+        "plays": 2,
+        "minutes": 90
+      },
+      {
+        "date": "2026-05-13",
+        "plays": 3,
+        "minutes": 60
+      },
+      {
+        "date": "2026-05-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-16",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-05-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-18",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-22",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-23",
+        "plays": 4,
+        "minutes": 210
+      },
+      {
+        "date": "2026-05-24",
+        "plays": 4,
+        "minutes": 60
+      },
+      {
+        "date": "2026-05-25",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-26",
+        "plays": 3,
+        "minutes": 60
+      },
+      {
+        "date": "2026-05-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-28",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-29",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-30",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-05-31",
+        "plays": 2,
+        "minutes": 240
+      },
+      {
+        "date": "2026-06-01",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-03",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-06-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-05",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-06-06",
+        "plays": 1,
+        "minutes": 240
+      },
+      {
+        "date": "2026-06-07",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-06-08",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-09",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-06-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-11",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-14",
+        "plays": 6,
+        "minutes": 240
+      },
+      {
+        "date": "2026-06-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-16",
+        "plays": 5,
+        "minutes": 105
+      },
+      {
+        "date": "2026-06-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-18",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-22",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-23",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-06-24",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-25",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-26",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-27",
+        "plays": 1,
+        "minutes": 210
+      },
+      {
+        "date": "2026-06-28",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-06-29",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-06-30",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-07-01",
+        "plays": 3,
+        "minutes": 30
+      },
+      {
+        "date": "2026-07-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-03",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-07",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-07-08",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-09",
+        "plays": 5,
+        "minutes": 75
+      },
+      {
+        "date": "2026-07-10",
+        "plays": 7,
+        "minutes": 150
+      },
+      {
+        "date": "2026-07-11",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-14",
+        "plays": 4,
+        "minutes": 150
+      },
+      {
+        "date": "2026-07-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-16",
+        "plays": 3,
+        "minutes": 60
+      },
+      {
+        "date": "2026-07-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-18",
+        "plays": 3,
+        "minutes": 120
+      },
+      {
+        "date": "2026-07-19",
+        "plays": 3,
+        "minutes": 240
+      },
+      {
+        "date": "2026-07-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-22",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-23",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-24",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-07-25",
+        "plays": 2,
+        "minutes": 90
+      },
+      {
+        "date": "2026-07-26",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-28",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-07-29",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-07-30",
+        "plays": 1,
+        "minutes": 90
+      },
+      {
+        "date": "2026-07-31",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-01",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-03",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-04",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-08-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-06",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-08-07",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-08",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-09",
+        "plays": 2,
+        "minutes": 240
+      },
+      {
+        "date": "2026-08-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-11",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-08-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-13",
+        "plays": 3,
+        "minutes": 60
+      },
+      {
+        "date": "2026-08-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-18",
+        "plays": 5,
+        "minutes": 90
+      },
+      {
+        "date": "2026-08-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-22",
+        "plays": 2,
+        "minutes": 240
+      },
+      {
+        "date": "2026-08-23",
+        "plays": 5,
+        "minutes": 195
+      },
+      {
+        "date": "2026-08-24",
+        "plays": 11,
+        "minutes": 165
+      },
+      {
+        "date": "2026-08-25",
+        "plays": 2,
+        "minutes": 90
+      },
+      {
+        "date": "2026-08-26",
+        "plays": 1,
+        "minutes": 15
+      },
+      {
+        "date": "2026-08-27",
+        "plays": 3,
+        "minutes": 60
+      },
+      {
+        "date": "2026-08-28",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-08-29",
+        "plays": 4,
+        "minutes": 255
+      },
+      {
+        "date": "2026-08-30",
+        "plays": 9,
+        "minutes": 240
+      },
+      {
+        "date": "2026-08-31",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-01",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-09-02",
+        "plays": 1,
+        "minutes": 15
+      },
+      {
+        "date": "2026-09-03",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-09-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-05",
+        "plays": 2,
+        "minutes": 240
+      },
+      {
+        "date": "2026-09-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-07",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-08",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-09-09",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-11",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-18",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-19",
+        "plays": 2,
+        "minutes": 240
+      },
+      {
+        "date": "2026-09-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-22",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-09-23",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-24",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-09-25",
+        "plays": 3,
+        "minutes": 150
+      },
+      {
+        "date": "2026-09-26",
+        "plays": 2,
+        "minutes": 90
+      },
+      {
+        "date": "2026-09-27",
+        "plays": 2,
+        "minutes": 90
+      },
+      {
+        "date": "2026-09-28",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-09-29",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-09-30",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-01",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-03",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-10-04",
+        "plays": 2,
+        "minutes": 210
+      },
+      {
+        "date": "2026-10-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-07",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-08",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-10-09",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-11",
+        "plays": 4,
+        "minutes": 180
+      },
+      {
+        "date": "2026-10-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-13",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-10-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-18",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-10-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-20",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-10-21",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-10-22",
+        "plays": 5,
+        "minutes": 60
+      },
+      {
+        "date": "2026-10-23",
+        "plays": 5,
+        "minutes": 120
+      },
+      {
+        "date": "2026-10-24",
+        "plays": 2,
+        "minutes": 240
+      },
+      {
+        "date": "2026-10-25",
+        "plays": 4,
+        "minutes": 270
+      },
+      {
+        "date": "2026-10-26",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-28",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-10-29",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-30",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-10-31",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-01",
+        "plays": 1,
+        "minutes": 240
+      },
+      {
+        "date": "2026-11-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-03",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-06",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-07",
+        "plays": 3,
+        "minutes": 180
+      },
+      {
+        "date": "2026-11-08",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-09",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-10",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-11-11",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-12",
+        "plays": 1,
+        "minutes": 60
+      },
+      {
+        "date": "2026-11-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-15",
+        "plays": 1,
+        "minutes": 210
+      },
+      {
+        "date": "2026-11-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-17",
+        "plays": 2,
+        "minutes": 90
+      },
+      {
+        "date": "2026-11-18",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-20",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-11-21",
+        "plays": 1,
+        "minutes": 240
+      },
+      {
+        "date": "2026-11-22",
+        "plays": 1,
+        "minutes": 240
+      },
+      {
+        "date": "2026-11-23",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-24",
+        "plays": 2,
+        "minutes": 60
+      },
+      {
+        "date": "2026-11-25",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-26",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-11-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-28",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-11-29",
+        "plays": 1,
+        "minutes": 240
+      },
+      {
+        "date": "2026-11-30",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-01",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-12-02",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-03",
+        "plays": 1,
+        "minutes": 30
+      },
+      {
+        "date": "2026-12-04",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-05",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-06",
+        "plays": 4,
+        "minutes": 240
+      },
+      {
+        "date": "2026-12-07",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-08",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-09",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-10",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-11",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-13",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-14",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-15",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-16",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-17",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-18",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-19",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-20",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-21",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-22",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-23",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-24",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-25",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-26",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-27",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-28",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-29",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-30",
+        "plays": 0,
+        "minutes": 0
+      },
+      {
+        "date": "2026-12-31",
+        "plays": 0,
+        "minutes": 0
+      }
+    ]
+  },
+  "locations": {
+    "totalUniqueLocations": 6,
+    "topLocations": [
+      {
+        "name": "Home",
+        "plays": 156,
+        "minutes": 6900,
+        "hours": 115,
+        "percentage": 57
+      },
+      {
+        "name": "Piccollage",
+        "plays": 102,
+        "minutes": 4785,
+        "hours": 79.8,
+        "percentage": 37
+      },
+      {
+        "name": "旅行",
+        "plays": 8,
+        "minutes": 390,
+        "hours": 6.5,
+        "percentage": 3
+      },
+      {
+        "name": "仲豪的公司",
+        "plays": 6,
+        "minutes": 450,
+        "hours": 7.5,
+        "percentage": 2
+      },
+      {
+        "name": "嘉義",
+        "plays": 2,
+        "minutes": 60,
+        "hours": 1,
+        "percentage": 1
+      }
+    ],
+    "loggedLocationPlays": 275
+  },
+  "milestones": {
+    "hIndex": 9,
+    "hIndexGames": [
+      {
+        "id": 420087,
+        "name": "Flip 7",
+        "plays": 16,
+        "minutes": 330,
+        "hours": 5.5,
+        "weight": 1.04,
+        "yearPublished": 2024,
+        "image": "images/games/420087.jpg",
+        "owned": true,
+        "isNewToYou": false,
+        "designers": [
+          "Eric Olsen"
+        ]
+      },
+      {
+        "id": 414317,
+        "name": "Harmonies",
+        "plays": 16,
+        "minutes": 330,
+        "hours": 5.5,
+        "weight": 2.01,
+        "yearPublished": 2024,
+        "image": "images/games/414317.png",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Johan Benvenuto"
+        ]
+      },
+      {
+        "id": 440540,
+        "name": "Take Time",
+        "plays": 15,
+        "minutes": 135,
+        "hours": 2.3,
+        "weight": 1.79,
+        "yearPublished": 2025,
+        "image": "images/games/440540.png",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Alexi Piovesan",
+          "Julien Prothière"
+        ]
+      },
+      {
+        "id": 324856,
+        "name": "The Crew: Mission Deep Sea",
+        "plays": 14,
+        "minutes": 180,
+        "hours": 3,
+        "weight": 2.06,
+        "yearPublished": 2021,
+        "image": "images/games/324856.jpg",
+        "owned": true,
+        "isNewToYou": false,
+        "designers": [
+          "Thomas Sing"
+        ]
+      },
+      {
+        "id": 446497,
+        "name": "Hot Streak",
+        "plays": 13,
+        "minutes": 375,
+        "hours": 6.3,
+        "weight": 1.22,
+        "yearPublished": 2025,
+        "image": "images/games/446497.jpg",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Jon Perry"
+        ]
+      },
+      {
+        "id": 352515,
+        "name": "Trio",
+        "plays": 13,
+        "minutes": 210,
+        "hours": 3.5,
+        "weight": 1.08,
+        "yearPublished": 2021,
+        "image": "images/games/352515.jpg",
+        "owned": true,
+        "isNewToYou": false,
+        "designers": [
+          "宮野 華也 (Kaya Miyano)"
+        ]
+      },
+      {
+        "id": 411982,
+        "name": "ito Rainbow",
+        "plays": 12,
+        "minutes": 120,
+        "hours": 2,
+        "weight": 1,
+        "yearPublished": 2022,
+        "image": "images/games/411982.png",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "326"
+        ]
+      },
+      {
+        "id": 318243,
+        "name": "Hitster",
+        "plays": 9,
+        "minutes": 450,
+        "hours": 7.5,
+        "weight": 1.02,
+        "yearPublished": 2022,
+        "image": "images/games/318243.jpg",
+        "owned": true,
+        "isNewToYou": true,
+        "designers": [
+          "Marcus Carleson"
+        ]
+      },
+      {
+        "id": 148228,
+        "name": "Splendor",
+        "plays": 9,
+        "minutes": 210,
+        "hours": 3.5,
+        "weight": 1.77,
+        "yearPublished": 2014,
+        "image": "images/games/148228.png",
+        "owned": true,
+        "isNewToYou": false,
+        "designers": [
+          "Marc André"
+        ]
+      }
+    ],
+    "newToYouCount": 43,
+    "newToYouPercentage": 64,
+    "topNewDiscovery": {
+      "id": 414317,
+      "name": "Harmonies",
+      "plays": 16,
+      "minutes": 330,
+      "hours": 5.5,
+      "weight": 2.01,
+      "yearPublished": 2024,
+      "image": "images/games/414317.png",
+      "owned": true,
+      "isNewToYou": true,
+      "designers": [
+        "Johan Benvenuto"
+      ]
+    },
+    "ownedPlays": 231,
+    "borrowedPlays": 44,
+    "ownedPercentage": 84,
+    "ownedUniqueGames": 45,
+    "totalOwnedCollection": 94
+  },
+  "designersAndEras": {
+    "topDesigners": [
+      {
+        "name": "Eric Olsen",
+        "plays": 16,
+        "minutes": 330,
+        "uniqueGames": 1,
+        "topGame": "Flip 7"
+      },
+      {
+        "name": "Johan Benvenuto",
+        "plays": 16,
+        "minutes": 330,
+        "uniqueGames": 1,
+        "topGame": "Harmonies"
+      },
+      {
+        "name": "Alexi Piovesan",
+        "plays": 15,
+        "minutes": 135,
+        "uniqueGames": 1,
+        "topGame": "Take Time"
+      },
+      {
+        "name": "Julien Prothière",
+        "plays": 15,
+        "minutes": 135,
+        "uniqueGames": 1,
+        "topGame": "Take Time"
+      },
+      {
+        "name": "Thomas Sing",
+        "plays": 14,
+        "minutes": 180,
+        "uniqueGames": 1,
+        "topGame": "The Crew: Mission Deep Sea"
+      }
+    ],
+    "oldestGame": {
+      "id": 118,
+      "name": "Modern Art",
+      "plays": 1,
+      "minutes": 60,
+      "hours": 1,
+      "weight": 2.27,
+      "yearPublished": 1992,
+      "image": "images/games/118.png",
+      "owned": false,
+      "isNewToYou": true,
+      "designers": [
+        "Reiner Knizia"
+      ]
+    },
+    "newestGame": {
+      "id": 440540,
+      "name": "Take Time",
+      "plays": 15,
+      "minutes": 135,
+      "hours": 2.3,
+      "weight": 1.79,
+      "yearPublished": 2025,
+      "image": "images/games/440540.png",
+      "owned": true,
+      "isNewToYou": true,
+      "designers": [
+        "Alexi Piovesan",
+        "Julien Prothière"
+      ]
+    },
+    "medianReleaseYear": 2019
+  }
+}

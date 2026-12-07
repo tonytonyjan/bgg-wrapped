@@ -31,4 +31,4 @@ A single-page **"Spotify Wrapped"–style** yearly board game retrospective powe
 1. Push this repository to GitHub (`.env` is gitignored).
 2. Add your BGG Bearer token under **Settings → Secrets and variables → Actions** as `BGG_TOKEN`.
 3. Under **Settings → Pages**, set **Source** to **GitHub Actions**.
-4. Trigger the **Deploy BGG Wrapped to GitHub Pages** workflow (or push to `main`). It also refreshes automatically every Sunday.
+4. Trigger the **Deploy BGG Wrapped to GitHub Pages** workflow (or push to `master`).

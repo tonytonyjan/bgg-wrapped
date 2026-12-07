@@ -150,6 +150,10 @@ describe('computeWrappedStats', () => {
     expect(res.calendar.longestStreakDays).toBe(3);
     expect(res.calendar.marathonDay?.date).toBe('2026-03-01');
     expect(res.calendar.marathonDay?.minutes).toBe(320);
+    expect(res.calendar.marathonDay?.games).toEqual([
+      'Vintage Classic',
+      'Heavy Euro',
+    ]);
     expect(res.calendar.dailyHeatmap).toHaveLength(365); // 2026 is not a leap year
 
     expect(res.locations.totalUniqueLocations).toBe(2);

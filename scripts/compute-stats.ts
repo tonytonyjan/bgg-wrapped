@@ -238,7 +238,7 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
   }));
   const dayAgg = new Map<
     string,
-    { plays: number; minutes: number; games: Set<string> }
+    { plays: number; minutes: number; games: Map<string, number> }
   >();
 
   // Location aggregation
@@ -289,12 +289,15 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
       if (dayEntry) {
         dayEntry.plays += playsCount;
         dayEntry.minutes += minutes;
-        dayEntry.games.add(displayName);
+        dayEntry.games.set(
+          displayName,
+          (dayEntry.games.get(displayName) ?? 0) + minutes,
+        );
       } else {
         dayAgg.set(play.date, {
           plays: playsCount,
           minutes,
-          games: new Set([displayName]),
+          games: new Map([[displayName, minutes]]),
         });
       }
     }
@@ -430,7 +433,9 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
         plays: entry.plays,
         minutes: entry.minutes,
         hours: round1(entry.minutes / 60),
-        games: Array.from(entry.games),
+        games: Array.from(entry.games.entries())
+          .sort((a, b) => b[1] - a[1])
+          .map(([name]) => name),
       };
     }
   }

@@ -346,14 +346,14 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
   const mechCounts = new Map<string, number>();
   const catCounts = new Map<string, number>();
   let weightedSum = 0;
-  let weightedPlays = 0;
+  let weightedMinutes = 0;
 
   const weightBuckets: WeightBucket[] = [
-    { label: '輕策', range: '1.0–1.8', plays: 0, percentage: 0 },
-    { label: '中輕', range: '1.8–2.4', plays: 0, percentage: 0 },
-    { label: '中策', range: '2.4–3.1', plays: 0, percentage: 0 },
-    { label: '中重', range: '3.1–3.8', plays: 0, percentage: 0 },
-    { label: '重策', range: '3.8–5.0', plays: 0, percentage: 0 },
+    { label: '輕策', range: '1.0–1.8', minutes: 0, percentage: 0 },
+    { label: '中輕', range: '1.8–2.4', minutes: 0, percentage: 0 },
+    { label: '中策', range: '2.4–3.1', minutes: 0, percentage: 0 },
+    { label: '中重', range: '3.1–3.8', minutes: 0, percentage: 0 },
+    { label: '重策', range: '3.8–5.0', minutes: 0, percentage: 0 },
   ];
 
   for (const g of gameSummaries) {
@@ -365,25 +365,27 @@ export function computeWrappedStats(input: ComputeStatsInput): WrappedData {
       for (const c of meta.categories) {
         catCounts.set(c, (catCounts.get(c) ?? 0) + g.plays);
       }
-      if (meta.weight > 0) {
-        weightedSum += meta.weight * g.plays;
-        weightedPlays += g.plays;
-        if (meta.weight < 1.8) weightBuckets[0].plays += g.plays;
-        else if (meta.weight < 2.4) weightBuckets[1].plays += g.plays;
-        else if (meta.weight < 3.1) weightBuckets[2].plays += g.plays;
-        else if (meta.weight < 3.8) weightBuckets[3].plays += g.plays;
-        else weightBuckets[4].plays += g.plays;
+      if (meta.weight > 0 && g.minutes > 0) {
+        weightedSum += meta.weight * g.minutes;
+        weightedMinutes += g.minutes;
+        if (meta.weight < 1.8) weightBuckets[0].minutes += g.minutes;
+        else if (meta.weight < 2.4) weightBuckets[1].minutes += g.minutes;
+        else if (meta.weight < 3.1) weightBuckets[2].minutes += g.minutes;
+        else if (meta.weight < 3.8) weightBuckets[3].minutes += g.minutes;
+        else weightBuckets[4].minutes += g.minutes;
       }
     }
   }
 
   for (const bucket of weightBuckets) {
     bucket.percentage =
-      weightedPlays > 0 ? Math.round((bucket.plays / weightedPlays) * 100) : 0;
+      weightedMinutes > 0
+        ? Math.round((bucket.minutes / weightedMinutes) * 100)
+        : 0;
   }
 
   const averageWeight =
-    weightedPlays > 0 ? round2(weightedSum / weightedPlays) : 0;
+    weightedMinutes > 0 ? round2(weightedSum / weightedMinutes) : 0;
 
   const toRankedTags = (map: Map<string, number>): RankedTag[] =>
     Array.from(map.entries())

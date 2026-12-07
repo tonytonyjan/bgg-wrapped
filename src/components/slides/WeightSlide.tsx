@@ -24,7 +24,7 @@ export function WeightSlide({ data }: { data: WrappedData }) {
       <div className="my-3 rounded-2xl border border-white/20 bg-black/25 p-4 backdrop-blur-md">
         <div className="flex items-baseline justify-between">
           <span className="text-sm font-bold tracking-wider text-white/80">
-            加權平均重度
+            依時數加權平均重度
           </span>
           <div className="font-display text-4xl font-extrabold text-emerald-300">
             {averageWeight.toFixed(2)}

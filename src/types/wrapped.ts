@@ -39,7 +39,7 @@ export interface ArchetypeInfo {
 export interface WeightBucket {
   label: string;
   range: string;
-  plays: number;
+  minutes: number;
   percentage: number;
 }
 

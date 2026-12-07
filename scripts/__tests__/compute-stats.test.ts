@@ -142,6 +142,10 @@ describe('computeWrappedStats', () => {
 
     expect(res.weightSpectrum.lightestGame?.name).toBe('Light Filler');
     expect(res.weightSpectrum.heaviestGame?.name).toBe('Heavy Euro');
+    // Weighted by minutes: (4.1*180 + 1.2*30 + 2.8*200) / (180+30+200) = 1334 / 410 = 3.25
+    expect(res.weightSpectrum.averageWeight).toBe(3.25);
+    expect(res.weightSpectrum.distribution[4].minutes).toBe(180);
+    expect(res.weightSpectrum.distribution[4].percentage).toBe(44);
 
     expect(res.calendar.longestStreakDays).toBe(3);
     expect(res.calendar.marathonDay?.date).toBe('2026-03-01');

@@ -70,7 +70,7 @@ export function SummarySlide({ data, onReplay }: SummarySlideProps) {
           <div className="mt-4 grid grid-cols-4 gap-2">
             {[
               { label: '總場次', value: String(data.overview.totalPlays) },
-              { label: '總時數', value: String(data.overview.totalHours) },
+              { label: '總時數', value: String(Math.round(data.overview.totalHours)) },
               { label: '款遊戲', value: String(data.overview.uniqueGames) },
               { label: 'H 指數', value: String(data.milestones.hIndex) },
             ].map((s) => (
